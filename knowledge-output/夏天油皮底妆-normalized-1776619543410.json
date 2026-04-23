@@ -1,0 +1,69 @@
+{
+  "keyword": "夏天油皮底妆",
+  "normalized_at": "2026-04-19T17:25:43.410Z",
+  "crawled_at": "2026-04-19T17:25:43.409Z",
+  "hot_titles": [
+    {
+      "title": "我居然只用3步就得到了这样清透发亮的底妆！",
+      "hook_type": "数字量化式",
+      "opening_hook": "我居然只用3步就得到了这样清透发亮的底妆",
+      "likes": 5141,
+      "collects": 4672,
+      "score": 14485
+    },
+    {
+      "title": "油皮混油夏天持妆大法",
+      "hook_type": "效果承诺式",
+      "opening_hook": "油皮混油夏天持妆大法",
+      "likes": 1398,
+      "collects": 1165,
+      "score": 3728
+    },
+    {
+      "title": "一天下来完全不脱妆",
+      "hook_type": "效果承诺式",
+      "opening_hook": "一天下来完全不脱妆",
+      "likes": 1224,
+      "collects": 919,
+      "score": 3062
+    }
+  ],
+  "benchmark_posts": [
+    {
+      "post_id": "68a33b54000000001c030da1",
+      "author": "早点睡觉",
+      "title": "油皮混油夏天持妆大法",
+      "likes": 1398,
+      "collects": 1165,
+      "comments": 64,
+      "image_count": 3,
+      "image_roles": [
+        "cover",
+        "info_card_1",
+        "info_card_2"
+      ],
+      "content_summary": "妆前：不用洗面奶，用补水喷雾喷三遍",
+      "structure": "general",
+      "source_url": "https://www.xiaohongshu.com/explore/xxx"
+    }
+  ],
+  "pain_points": [
+    {
+      "question": "油皮用什么粉底液",
+      "count": 45,
+      "category": "产品选择类"
+    },
+    {
+      "question": "妆前是保湿喷雾好还是湿敷比较好呀",
+      "count": 15,
+      "category": "妆前保湿类"
+    }
+  ],
+  "summary": {
+    "total_titles": 3,
+    "total_posts": 1,
+    "total_pain_points": 2,
+    "top_hook_type": "数字量化式",
+    "avg_image_count": 3
+  }
+}

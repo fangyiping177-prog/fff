@@ -1,0 +1,3 @@
+[2026-04-20T08:54:19.218Z] [Crawl] 开始抓取 keyword=油皮定妆
+[2026-04-20T08:54:32.666Z] [Crawl] 原始数据已保存: D:\claude\xhs-auto\automation\knowledge-output\raw\油皮定妆-2026-04-20T08-54-19.raw.json
+[2026-04-20T08:54:32.666Z] [Crawl] 数据来源: real_crawl=1, reused_raw=0, is_mock=0

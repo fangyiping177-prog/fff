@@ -1,0 +1,22 @@
+﻿{
+    "check_passed":  true,
+    "ban_list":  [
+                     "sisters",
+                     "family",
+                     "listen up",
+                     "must read",
+                     "trust me",
+                     "tips",
+                     "must see",
+                     "highly recommend"
+                 ],
+    "hook_pools":  [
+                       "story",
+                       "question",
+                       "shock",
+                       "confession"
+                   ],
+    "recent_openings":  {
+
+                        }
+}

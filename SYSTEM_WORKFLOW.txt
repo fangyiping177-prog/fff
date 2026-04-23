@@ -1,0 +1,210 @@
+# 小红书内容生产系统 - 完整工作流程
+
+## 项目路径
+D:\claude\xhs-auto
+
+---
+
+## 一、核心成功脚本
+
+### 1. 单图生成（基线脚本）
+**文件**: `D:\claude\xhs-auto\automation\generate_one_image_test.ps1`
+
+**功能**:
+- 读取 .env.txt 配置
+- 调用 APIMart 图片生成 API
+- 轮询 task_id 等待完成
+- 下载图片到本地
+
+**配置读取**:
+- 配置文件: D:\claude\xhs-auto.env.txt
+- 关键参数:
+  - IMAGE_API_KEY
+  - IMAGE_API_BASE_URL = https://api.apimart.ai/v1
+  - IMAGE_MODEL = gpt-4o-image
+  - IMAGE_SIZE = 2:3
+  - IMAGE_OUTPUT_DIR = D:\claude\xhs-auto\assets\generated-images
+
+**输出**:
+- 图片保存到: D:\claude\xhs-auto\assets\generated-images\
+- 输出文件名: test_cover_h3.png (当前hardcoded)
+
+---
+
+### 2. 三图生成脚本
+**文件**: `D:\claude\xhs-auto\automation\generate_three_images_test.ps1`
+
+**功能**:
+- 基于单图脚本逻辑扩展
+- 生成 1 张 AI 封面图
+- 生成 2 张信息卡 markdown 文件
+
+**输出**:
+- test_cover.png (AI生成封面)
+- test_card_01.md (痛点卡)
+- test_card_02.md (方法卡)
+- 保存目录: D:\claude\xhs-auto\assets\generated-images
+
+---
+
+### 3. 批量生成脚本
+**文件**: `D:\claude\xhs-auto\automation\generate_cover_batch_v1.ps1`
+
+**功能**:
+- 一次生成 4 张封面图
+- 从 prompt 文件读取
+- 生成运行日志
+
+---
+
+## 二、已固化的 Prompt
+
+**文件**: `D:\claude\xhs-auto\prompts\final_real_cover_prompt_v1.txt`
+
+**内容**:
+A raw realistic smartphone mirror photo of a young Asian woman at home during a busy weekday morning, ordinary apartment bathroom, casual oversized home T-shirt, slightly slouched non-model posture, natural sleepy expression, loose messy hair, subtle under-eye darkness, realistic skin texture and small imperfections, uneven lighting from bathroom lamp and weak daylight, slightly cramped space, lived-in sink counter with skincare bottles, toothbrush cup, tissue, comb and random daily clutter, quick spontaneous snapshot, imperfect off-center framing, slight phone lens distortion, mild grain, authentic messy real-life atmosphere, looks like a real personal Xiaohongshu post instead of a generated image, not commercial, not studio, not polished, not poster-like, not beauty campaign, not glossy, not clean luxury aesthetic, not influencer glam shot, avoid polished beauty photography, avoid studio portrait feeling, avoid luxury bathroom styling, avoid perfect symmetry, avoid flawless skin, avoid cinematic color grading, avoid overdesigned composition, avoid influencer-style glamour
+
+---
+
+## 三、已禁止使用的旧脚本
+
+以下脚本不再使用（有问题）:
+- D:\claude\xhs-auto\automation\generate_images_from_api.ps1
+- D:\claude\xhs-auto\automation\generate_images_from_api.js
+
+**原因**: 乱码、重复请求、HTML被当成task_id
+
+---
+
+## 四、小红书 MCP 发布
+
+### 登录检查
+```
+mcp__xiaohongshu-mcp__check_login_status
+```
+
+### 发布内容
+```
+mcp__xiaohongshu-mcp__publish_content
+参数:
+- title: 标题
+- content: 正文
+- images: 图片路径数组
+- tags: 标签数组
+- visibility: 可见范围 ("仅自己可见" / "公开可见" / "仅互关好友可见")
+- is_original: false
+```
+
+### 发布日志
+文件: D:\claude\xhs-auto\content\posting_log.txt
+
+格式:
+====================
+日期：{日期}
+主题：{主题}
+角度：{角度}
+标题：{标题}
+图片：{图片路径}
+可见范围：{可见范围}
+是否发布成功：{成功/失败}
+链接/备注：{备注}
+================================
+
+---
+
+## 五、发帖需求文件
+
+文件: D:\claude\xhs-auto\content\post_request.txt
+
+格式:
+主题：夏天油皮底妆
+角度：踩坑分享
+目标人群：油皮上班族女生
+场景：早高峰通勤 + 办公室空调房 + 下午脱妆
+图片路径：D:/claude/xhs-auto/assets/images/xxx.png
+可见范围：仅自己可见
+
+---
+
+## 六、目录结构
+
+```
+D:\claude\xhs-auto\
+├── .env.txt                    # 配置文件
+├── automation\
+│   ├── generate_one_image_test.ps1      # 单图生成（基线）
+│   ├── generate_three_images_test.ps1   # 3图生成
+│   ├── generate_cover_batch_v1.ps1      # 批量生成
+│   └── three_images_readme.md           # 使用说明
+├── prompts\
+│   ├── final_real_cover_prompt_v1.txt   # 固化prompt
+│   ├── real_cover_prompt_template.txt   # prompt模板
+│   └── real_cover_prompt_variants.txt   # A/B/C版本prompt
+├── notes\
+│   ├── reference_image_breakdown_template.md  # 参考图拆解模板
+│   ├── cover_selection_checklist.md           # 选图清单
+│   └── next_step_usage.md                     # 操作说明
+├── content\
+│   ├── post_request.txt     # 发帖需求
+│   └── posting_log.txt      # 发布日志
+├── assets\
+│   ├── generated-images\    # 测试图片输出目录
+│   ├── final-post-images\   # 最终发帖图片
+│   ├── reference-images\    # 参考图
+│   └── reference-covers\    # 封面参考图
+├── obsidian-sync\xhs-knowledge\   # 知识库
+└── scripts\
+    └── publish_obsidian_with_log_prompt.txt  # 发布流程prompt
+```
+
+---
+
+## 七、运行命令汇总
+
+### 1. 生成单张测试图
+```powershell
+cd D:\claude\xhs-auto\automation
+.\generate_one_image_test.ps1
+```
+
+### 2. 生成3张图（1封面+2文案）
+```powershell
+cd D:\claude\xhs-auto\automation
+.\generate_three_images_test.ps1
+```
+
+### 3. 批量生成4张封面
+```powershell
+cd D:\claude\xhs-auto\automation
+.\generate_cover_batch_v1.ps1
+```
+
+---
+
+## 八、关键规则
+
+1. 不修改成功基线脚本 (generate_one_image_test.ps1)
+2. 不再修旧图片脚本 (generate_images_from_api.ps1/js)
+3. 所有新功能另开文件
+4. 不碰 OpenClaw
+5. 不引入中文 prompt 文件解析
+6. 图片输出目录用 generated-images
+7. MCP 发布用 "仅自己可见" 测试
+
+---
+
+## 九、当前可执行流程
+
+1. 修改 post_request.txt 设定发帖需求
+2. 运行 generate_three_images_test.ps1 生成素材
+3. 调用 MCP publish_content 发布
+4. 自动写入 posting_log.txt
+
+---
+
+## 十、注意事项
+
+- PowerShell 脚本使用英文 prompt 避免乱码
+- MCP 工具需要先 check_login_status 确认登录
+- 图片生成需要等待 8 秒再轮询
+- 轮询时如果遇到 "Invalid task ID" 需要等待重试

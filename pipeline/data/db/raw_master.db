@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "created": 1776933338086,
+  "data": [
+    {
+      "note_id": "note_001",
+      "title": "油皮用什么粉底液不容易脱妆",
+      "desc": "夏天出油快",
+      "user": "美妆博主A",
+      "likes": 2500,
+      "collects": 300,
+      "comments": [
+        {
+          "user": "用户Q1",
+          "content": "油皮能用吗?",
+          "likes": 5
+        },
+        {
+          "user": "用户Q2",
+          "content": "价格多少?",
+          "likes": 3
+        },
+        {
+          "user": "用户Q3",
+          "content": "干皮可以吗?",
+          "likes": 4
+        },
+        {
+          "user": "用户Q4",
+          "content": "在哪买?",
+          "likes": 2
+        },
+        {
+          "user": "用户Q5",
+          "content": "真的有用吗?",
+          "likes": 6
+        }
+      ],
+      "category": "beauty",
+      "source_keyword": "粉底"
+    },
+    {
+      "note_id": "note_002",
+      "title": "妆前保湿是喷喷雾还是湿敷好",
+      "desc": "妆前保湿方法",
+      "user": "护肤达人B",
+      "likes": 1800,
+      "collects": 200,
+      "comments": [
+        {
+          "user": "用户Q1",
+          "content": "油皮能用吗?",
+          "likes": 5
+        },
+        {
+          "user": "用户Q2",
+          "content": "价格多少?",
+          "likes": 3
+        },
+        {
+          "user": "用户Q3",
+          "content": "干皮可以吗?",
+          "likes": 4
+        },
+        {
+          "user": "用户Q4",
+          "content": "在哪买?",
+          "likes": 2
+        },
+        {
+          "user": "用户Q5",
+          "content": "真的有用吗?",
+          "likes": 6
+        }
+      ],
+      "category": "beauty",
+      "source_keyword": "保湿"
+    },
+    {
+      "note_id": "note_003",
+      "title": "夏天底妆步骤要不要那么复杂",
+      "desc": "简化流程",
+      "user": "通勤族C",
+      "likes": 1200,
+      "collects": 150,
+      "comments": [
+        {
+          "user": "用户Q1",
+          "content": "油皮能用吗?",
+          "likes": 5
+        },
+        {
+          "user": "用户Q2",
+          "content": "价格多少?",
+          "likes": 3
+        },
+        {
+          "user": "用户Q3",
+          "content": "干皮可以吗?",
+          "likes": 4
+        },
+        {
+          "user": "用户Q4",
+          "content": "在哪买?",
+          "likes": 2
+        },
+        {
+          "user": "用户Q5",
+          "content": "真的有用吗?",
+          "likes": 6
+        }
+      ],
+      "category": "beauty",
+      "source_keyword": "步骤"
+    },
+    {
+      "note_id": "note_004",
+      "title": "是不是换粉底就能解决出油",
+      "desc": "出油原因分析",
+      "user": "护肤小白D",
+      "likes": 980,
+      "collects": 100,
+      "comments": [
+        {
+          "user": "用户Q1",
+          "content": "油皮能用吗?",
+          "likes": 5
+        },
+        {
+          "user": "用户Q2",
+          "content": "价格多少?",
+          "likes": 3
+        },
+        {
+          "user": "用户Q3",
+          "content": "干皮可以吗?",
+          "likes": 4
+        },
+        {
+          "user": "用户Q4",
+          "content": "在哪买?",
+          "likes": 2
+        },
+        {
+          "user": "用户Q5",
+          "content": "真的有用吗?",
+          "likes": 6
+        }
+      ],
+      "category": "beauty",
+      "source_keyword": "出油"
+    },
+    {
+      "note_id": "note_005",
+      "title": "如何快速搞定底妆出门",
+      "desc": "快速上妆",
+      "user": "上班族E",
+      "likes": 850,
+      "collects": 90,
+      "comments": [
+        {
+          "user": "用户Q1",
+          "content": "油皮能用吗?",
+          "likes": 5
+        },
+        {
+          "user": "用户Q2",
+          "content": "价格多少?",
+          "likes": 3
+        },
+        {
+          "user": "用户Q3",
+          "content": "干皮可以吗?",
+          "likes": 4
+        },
+        {
+          "user": "用户Q4",
+          "content": "在哪买?",
+          "likes": 2
+        },
+        {
+          "user": "用户Q5",
+          "content": "真的有用吗?",
+          "likes": 6
+        }
+      ],
+      "category": "beauty",
+      "source_keyword": "快速"
+    },
+    {
+      "note_id": "note_006",
+      "title": "3步搞定夏天油皮底妆",
+      "desc": "简单方法",
+      "user": "美妆教程F",
+      "likes": 3200,
+      "collects": 400,
+      "comments": [
+        {
+          "user": "用户Q1",
+          "content": "油皮能用吗?",
+          "likes": 5
+        },
+        {
+          "user": "用户Q2",
+          "content": "价格多少?",
+          "likes": 3
+        },
+        {
+          "user": "用户Q3",
+          "content": "干皮可以吗?",
+          "likes": 4
+        },
+        {
+          "user": "用户Q4",
+          "content": "在哪买?",
+          "likes": 2
+        },
+        {
+          "user": "用户Q5",
+          "content": "真的有用吗?",
+          "likes": 6
+        }
+      ],
+      "category": "beauty",
+      "source_keyword": "3步"
+    },
+    {
+      "note_id": "note_007",
+      "title": "油皮 vs 干皮粉底测评",
+      "desc": "对比测评",
+      "user": "测评博主G",
+      "likes": 2100,
+      "collects": 250,
+      "comments": [
+        {
+          "user": "用户Q1",
+          "content": "油皮能用吗?",
+          "likes": 5
+        },
+        {
+          "user": "用户Q2",
+          "content": "价格多少?",
+          "likes": 3
+        },
+        {
+          "user": "用户Q3",
+          "content": "干皮可以吗?",
+          "likes": 4
+        },
+        {
+          "user": "用户Q4",
+          "content": "在哪买?",
+          "likes": 2
+        },
+        {
+          "user": "用户Q5",
+          "content": "真的有用吗?",
+          "likes": 6
+        }
+      ],
+      "category": "beauty",
+      "source_keyword": "测评"
+    },
+    {
+      "note_id": "note_008",
+      "title": "这几个误区千万不要踩",
+      "desc": "避坑指南",
+      "user": "护肤老司机H",
+      "likes": 1500,
+      "collects": 180,
+      "comments": [
+        {
+          "user": "用户Q1",
+          "content": "油皮能用吗?",
+          "likes": 5
+        },
+        {
+          "user": "用户Q2",
+          "content": "价格多少?",
+          "likes": 3
+        },
+        {
+          "user": "用户Q3",
+          "content": "干皮可以吗?",
+          "likes": 4
+        },
+        {
+          "user": "用户Q4",
+          "content": "在哪买?",
+          "likes": 2
+        },
+        {
+          "user": "用户Q5",
+          "content": "真的有用吗?",
+          "likes": 6
+        }
+      ],
+      "category": "beauty",
+      "source_keyword": "误区"
+    },
+    {
+      "note_id": "note_009",
+      "title": "推荐几个自用好物",
+      "desc": "好物推荐",
+      "user": "种草达人I",
+      "likes": 2800,
+      "collects": 350,
+      "comments": [
+        {
+          "user": "用户Q1",
+          "content": "油皮能用吗?",
+          "likes": 5
+        },
+        {
+          "user": "用户Q2",
+          "content": "价格多少?",
+          "likes": 3
+        },
+        {
+          "user": "用户Q3",
+          "content": "干皮可以吗?",
+          "likes": 4
+        },
+        {
+          "user": "用户Q4",
+          "content": "在哪买?",
+          "likes": 2
+        },
+        {
+          "user": "用户Q5",
+          "content": "真的有用吗?",
+          "likes": 6
+        }
+      ],
+      "category": "beauty",
+      "source_keyword": "推荐"
+    },
+    {
+      "note_id": "note_010",
+      "title": "真实使用反馈",
+      "desc": "心得分享",
+      "user": "真实用户J",
+      "likes": 900,
+      "collects": 80,
+      "comments": [
+        {
+          "user": "用户Q1",
+          "content": "油皮能用吗?",
+          "likes": 5
+        },
+        {
+          "user": "用户Q2",
+          "content": "价格多少?",
+          "likes": 3
+        },
+        {
+          "user": "用户Q3",
+          "content": "干皮可以吗?",
+          "likes": 4
+        },
+        {
+          "user": "用户Q4",
+          "content": "在哪买?",
+          "likes": 2
+        },
+        {
+          "user": "用户Q5",
+          "content": "真的有用吗?",
+          "likes": 6
+        }
+      ],
+      "category": "beauty",
+      "source_keyword": "反馈"
+    }
+  ],
+  "updated": 1776933754636
+}

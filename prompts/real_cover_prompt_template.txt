@@ -1,0 +1,85 @@
+# Real Cover Prompt Template
+# Structure for building realistic Xiaohongshu cover image prompts
+
+## 1. Subject Description (主体描述)
+- Subject: young Asian woman / hand holding product / etc.
+- Who: 普通女生 / 年轻女性 / etc.
+
+## 2. Action Description (动作描述)
+- Action: standing naturally / looking at camera / holding product / etc.
+- Pose: casual / relaxed / not stiff / slightly turned / etc.
+
+## 3. Scene Description (场景描述)
+- Location: bedroom / bathroom / dressing room / living room
+- Background: light-colored wall / messy desk / skincare products / mirror
+- Environment: 普通公寓 / 居家环境 / everyday home
+
+## 4. Lighting Description (光线描述)
+- Light source: natural window light / side light from window
+- Quality: soft / diffused / not harsh
+- Effect: natural shadows / not dramatic
+
+## 5. Camera Description (镜头描述)
+- Angle: front-facing / slightly above eye level
+- Distance: close-up portrait / medium shot
+- Feel: 手机拍摄 / phone camera / not professional camera
+
+## 6. Person Realism (人物真实感)
+- Makeup: light natural makeup / no heavy makeup / everyday look
+- Expression: slight smile / approachable / not perfect
+- Skin: visible texture / slight imperfections / not overly smoothed
+
+## 7. Style Constraints (风格约束 - 反AI关键词)
+```
+not overly polished
+not commercial
+not poster-like
+not studio lighting
+not professional backdrop
+not retouched
+not perfect skin
+not dramatic pose
+not staged
+not AI-generated
+no harsh shadows
+not filtered
+slight imperfections
+realistic skin texture
+authentic moment
+candid
+everyday look
+```
+
+---
+
+# Full Template Example
+
+[Subject], [Action], in [Scene],
+[Lighting description],
+[Camera description],
+[Person realism description],
+[Style constraints]
+
+---
+
+# Quick Fill Template
+
+```
+[young Asian woman],
+[standing casually holding product] in [bedroom with light wall],
+natural window light from side, soft diffused lighting,
+front-facing portrait close-up, phone camera feel,
+light natural makeup, slight smile, realistic skin texture visible,
+not overly polished, not commercial, not studio lighting,
+not professional backdrop, not retouched, not perfect skin,
+slight imperfections, candid moment, everyday look
+```
+
+---
+
+# Key Principles
+
+1. More constraints = more realistic (but too many = unnatural)
+2. Keep 5-8 "not XXX" keywords for best results
+3. Always include: natural light, casual pose, slight imperfections
+4. Remove: perfect, studio, commercial, poster, dramatic

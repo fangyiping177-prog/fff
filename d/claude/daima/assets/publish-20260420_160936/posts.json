@@ -1,0 +1,23 @@
+﻿[
+    {
+        "images":  [
+                       "D:\\claude\\xhs-auto\\assets\\publish-20260420_160936\\cover_0.png"
+                   ],
+        "title":  "Post 1 Title",
+        "content":  "Post 1 content"
+    },
+    {
+        "images":  [
+                       "D:\\claude\\xhs-auto\\assets\\publish-20260420_160936\\cover_1.png"
+                   ],
+        "title":  "Post 2 Title",
+        "content":  "Post 2 content"
+    },
+    {
+        "images":  [
+                       "D:\\claude\\xhs-auto\\assets\\publish-20260420_160936\\cover_2.png"
+                   ],
+        "title":  "Post 3 Title",
+        "content":  "Post 3 content"
+    }
+]

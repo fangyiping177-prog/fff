@@ -1,0 +1,17 @@
+﻿{
+    "content_first_sentence":  "你们有没有发现",
+    "first_sentence_dedup_triggered":  false,
+    "target_image_count":  3,
+    "dedup_triggered":  true,
+    "source_image_count":  3,
+    "original_title":  "油皮脱妆的元凶居然不是粉底液！",
+    "images":  [
+                   "D:\\claude\\xhs-auto\\assets\\final-post-images\\20260420_153751\\cover.png",
+                   "D:\\claude\\xhs-auto\\assets\\final-post-images\\20260420_153751\\card_01.png",
+                   "D:\\claude\\xhs-auto\\assets\\final-post-images\\20260420_153751\\card_02.png"
+               ],
+    "image_count":  3,
+    "title_dedup_triggered":  true,
+    "title":  "我之前一直搞错了，油皮脱妆的真相",
+    "original_first_sentence":  "你们有没有发现"
+}

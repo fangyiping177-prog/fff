@@ -1,0 +1,60 @@
+{
+  "normalized_source_file": "D:\\claude\\xhs-auto\\automation\\knowledge-output\\normalized\\油皮粉底液推荐-2026-04-20T12-11-13.normalized.json",
+  "topic": "油皮粉底液推荐",
+  "normalized_keyword": "油皮粉底液推荐",
+  "raw_pain_point": "以为换粉底就能解决出油",
+  "selected_angle": {
+    "angle_name": "可能不是粉底的问题，是方法错了",
+    "angle_type": "误区型",
+    "core_pain_point": "以为换粉底就能解决出油",
+    "supporting_scene": "用了很多控油粉底还是脱妆",
+    "supporting_phrase": "换了好几种粉底还是一样",
+    "fit_title_skeletons": [
+      "反思型",
+      "轻反转型"
+    ],
+    "fit_hook_types": [
+      "轻反转型",
+      "小发现型"
+    ],
+    "priority_score": 7
+  },
+  "human_angle": {
+    "raw_pain_point": "以为换粉底就能解决出油",
+    "rewritten_angle_statement": "我一直误会了，真正的问题在这",
+    "human_experience_line": "一直以为是产品的问题",
+    "scene_line": "用很好的粉底还是脱",
+    "soft_conclusion": "不是它不好，是顺序没对",
+    "angle_type": "误区型"
+  },
+  "title": "到下午才发现，真正让脸发灰的不是出油",
+  "hook": "我以前真的是一有问题就先怪粉底。",
+  "body": "这件事我真的是反复遇到，后来才慢慢看出来用很好的粉底还是脱。\n\n我以前最常做的事就是先怪产品，觉得只要换一个就能解决。\n\n后来我慢慢意识到，我一直误会了，真正的问题在这。不是它不好，是顺序没对，整个妆面的稳定度就会比以前好很多。\n\n现在再回头看，我更愿意先把前面的顺序理顺，不是它不好，是顺序没对。",
+  "quality_check": {
+    "title": {
+      "pass": true,
+      "issues": [],
+      "suggestion": "PASS"
+    },
+    "hook": {
+      "pass": true,
+      "issues": [],
+      "suggestion": "PASS"
+    },
+    "body": {
+      "pass": true,
+      "issues": [],
+      "suggestion": "PASS"
+    },
+    "overall": "PASS",
+    "failedItems": []
+  },
+  "cover_prompt": "Casual iPhone snapshot of a young Asian woman, at home in soft window light, casual and unposed, everyday lived-in surroundings, slight T-zone shine, natural skin texture, subtle makeup wear, authentic Xiaohongshu lifestyle feeling, not studio lighting, not overly polished, not commercial, vertical 2:3 composition, topic hint: 油皮粉底液推荐, scene hint: 可能不是粉底的问题，是方法错了",
+  "card_01_markdown": "# 这次最容易踩坑的点\n- 以为换粉底就能解决出油\n- 一直以为是产品的问题\n- 用很好的粉底还是脱\n---\n## 我后来才发现\n我一直误会了，真正的问题在这",
+  "card_02_markdown": "# 我后来改的 3 件事\n- 先找真正出问题的步骤\n- 别一不稳就先怪产品\n- 把顺序调对再看结果\n---\n## 现在更重要的是\n不是它不好，是顺序没对",
+  "benchmark_hint": {
+    "benchmark_title": "油皮都去用这个粉底液好吗",
+    "benchmark_structure": "general",
+    "benchmark_image_count": 3
+  }
+}

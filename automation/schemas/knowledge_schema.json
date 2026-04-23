@@ -1,0 +1,28 @@
+# Knowledge Base Data Schema
+# 知识库模块统一数据结构
+
+{
+  "keyword": "夏天油皮底妆",
+  "topic": "美妆-底妆",
+  "title": "油皮混油夏天持妆大法",
+  "hook_type": "效果承诺式",
+  "opening_hook": "一天下来完全不脱妆",
+  "pain_points": [
+    "妆前保湿方法",
+    "卡粉浮粉",
+    "下午必脱妆",
+    "产品选择困难"
+  ],
+  "image_count": 3,
+  "image_roles": ["cover", "info_card_1", "info_card_2"],
+  "structure": "problem_solution",
+  "reusable_phrases": [
+    "XXX大法",
+    "完全不/从不XXX",
+    "只用X步",
+    "抄作业"
+  ],
+  "source_url": "https://www.xiaohongshu.com/explore/xxx",
+  "source_type": "对标笔记",
+  "collected_at": "2026-04-20T10:00:00Z"
+}

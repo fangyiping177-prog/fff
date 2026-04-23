@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "b79c1f8381abd310",
+    "type": "split",
+    "children": [
+      {
+        "id": "041e99df177bc1a5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "17ee3e19fe6b1450",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "05-图片策略库/封面风格/封面风格规则.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "封面风格规则"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "706bc575b46c8bef",
+    "type": "split",
+    "children": [
+      {
+        "id": "e0574d47f2a3e16d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "46baf5062ae44747",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "5dd76903dc22cc5a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "70260235de6442f2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ea90843ac7def810",
+    "type": "split",
+    "children": [
+      {
+        "id": "f4961a65069cd6a2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8efc79f87f9a3884",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "05-图片策略库/封面风格/封面风格规则.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "封面风格规则 的反向链接列表"
+            }
+          },
+          {
+            "id": "a87b3039541a564d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "05-图片策略库/封面风格/封面风格规则.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "封面风格规则 的出链列表"
+            }
+          },
+          {
+            "id": "00e7ec11a9ea32e2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "5f85409df24fe2b2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "7673f4f835fcfbae",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "05-图片策略库/封面风格/封面风格规则.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "封面风格规则 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "46baf5062ae44747",
+  "lastOpenFiles": [
+    "03-爆文拆解/开头Hook/夏天油皮底妆-开头Hook.md",
+    "03-爆文拆解/开头Hook",
+    "05-图片策略库/配图结构/夏天油皮底妆-配图结构-2026-04-19T17-44-48.md",
+    "04-热点素材库/评论痛点/夏天油皮底妆-评论痛点-2026-04-19T17-44-48.md",
+    "03-爆文拆解/对标笔记结构/夏天油皮底妆-爆文结构.md",
+    "03-爆文拆解/对标笔记结构",
+    "04-热点素材库/对标素材/夏天油皮底妆-对标笔记.md",
+    "04-热点素材库/对标素材",
+    "04-热点素材库/热门标题/夏天油皮底妆-热门标题-2026-04-19T17-44-48.md",
+    "05-图片策略库/配图结构/测试关键词-配图结构.md",
+    "04-热点素材库/评论痛点/测试关键词-评论痛点.md",
+    "04-热点素材库/对标笔记/测试关键词-对标笔记.md",
+    "04-热点素材库/热门标题/测试关键词-热门标题.md",
+    "06-图片反向拆解/反向提示词/real_ref_01-提示词.md",
+    "06-图片反向拆解/真实感拆解/real_ref_01-拆解.md",
+    "06-图片反向拆解/反向提示词",
+    "06-图片反向拆解/真实感拆解",
+    "06-图片反向拆解",
+    "05-图片策略库/视觉元素/夏天油皮底妆-视觉元素.md",
+    "05-图片策略库/配图结构/夏天油皮底妆-配图结构.md",
+    "05-图片策略库/封面风格/夏天油皮底妆-封面规律.md",
+    "05-图片策略库/AI提示词/AI出图规则.md",
+    "05-图片策略库/视觉元素/视觉元素规则.md",
+    "05-图片策略库/配图结构/配图结构规则.md",
+    "05-图片策略库/封面风格/封面风格规则.md",
+    "03-爆文拆解/爆文拆解.md",
+    "05-图片策略库/AI提示词",
+    "05-图片策略库/视觉元素",
+    "05-图片策略库/配图结构",
+    "05-图片策略库/封面风格",
+    "04-热点素材库/评论痛点/夏天油皮底妆-评论痛点.md",
+    "04-热点素材库/热门标题/夏天油皮底妆-热门标题.md",
+    "04-热点素材库/对标笔记/夏天油皮底妆-对标笔记.md",
+    "02-选题池/选题池.md",
+    "02-选题池/未命名/未命名.md",
+    "02-选题池/选题池/未命名.canvas",
+    "02.md"
+  ]
+}

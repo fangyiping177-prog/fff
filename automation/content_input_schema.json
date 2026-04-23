@@ -1,0 +1,61 @@
+{
+  "$schema": "内容生成输入结构",
+  "description": "从抓取结果提炼的完整输入，用于驱动文案生成",
+
+  "required_fields": {
+    "topic": "string - 主题关键词",
+    "target_persona": "string - 目标人群描述",
+    "scene": "string - 核心场景"
+  },
+
+  "optional_fields": {
+    "pain_points": [
+      "array - 评论区高频痛点，每个包含 question, count, category"
+    ],
+    "common_mistakes": [
+      "array - 高频误区列表"
+    ],
+    "benchmark_titles": [
+      "array - 抓取到的对标标题列表"
+    ],
+    "hook_style": "string - 对标首句风格",
+    "benchmark_structure": "string - 对标正文结构",
+    "reusable_phrases": [
+      "array - 评论区的原话/可复用表达"
+    ],
+    "image_count": "number - 对标图片数量",
+    "image_roles": [
+      "array - 对标图片结构角色"
+    ],
+    "angle_candidates": [
+      "array - 可写角度候选列表"
+    ]
+  },
+
+  "example": {
+    "topic": "夏天油皮底妆",
+    "target_persona": "油皮/混油皮女生",
+    "scene": "夏天高温、出油快、容易脱妆",
+    "pain_points": [
+      { "question": "油皮用什么粉底液", "count": 45, "category": "产品选择类" },
+      { "question": "妆前是保湿喷雾好还是湿敷比较好呀", "count": 15, "category": "妆前保湿类" }
+    ],
+    "common_mistakes": [
+      "以为控油靠粉底",
+      "妆前涂太多层"
+    ],
+    "benchmark_titles": [
+      "我居然只用3步就得到了这样清透发亮的底妆！",
+      "油皮混油夏天持妆大法",
+      "一天下来完全不脱妆"
+    ],
+    "hook_style": "数字量化式+效果承诺式",
+    "benchmark_structure": "general",
+    "reusable_phrases": [
+      "不是掉了，是整张脸变黄了",
+      "下午就开始反光"
+    ],
+    "image_count": 3,
+    "image_roles": ["cover", "info_card_1", "info_card_2"]
+  }
+}

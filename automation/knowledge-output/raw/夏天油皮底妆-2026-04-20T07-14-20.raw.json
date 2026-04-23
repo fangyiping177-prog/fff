@@ -1,0 +1,88 @@
+{
+  "keyword": "夏天油皮底妆",
+  "topic": "美妆-底妆",
+  "angle": "油皮夏日持妆技巧",
+  "hot_titles": [
+    {
+      "title": "暴汗不脱妆live",
+      "likes": "31",
+      "collects": "15",
+      "source_url": "https://www.xiaohongshu.com/explore/68be3b81000000001d002795"
+    },
+    {
+      "title": "一天下来完全不脱妆（室内一直活动）",
+      "likes": "1226",
+      "collects": "919",
+      "source_url": "https://www.xiaohongshu.com/explore/683df383000000000f03132a"
+    },
+    {
+      "title": "瑕疵皮暴汗两小时的底妆",
+      "likes": "321",
+      "collects": "109",
+      "source_url": "https://www.xiaohongshu.com/explore/68591afc000000002203e0c3"
+    },
+    {
+      "title": "我居然只用3步就得到了这样清透发亮的底妆！",
+      "likes": "5243",
+      "collects": "4754",
+      "source_url": "https://www.xiaohongshu.com/explore/69aba01e000000001b01ce62"
+    },
+    {
+      "title": "油皮混油夏天持妆大法[得意R]",
+      "likes": "1421",
+      "collects": "1182",
+      "source_url": "https://www.xiaohongshu.com/explore/68a33b54000000001c030da1"
+    },
+    {
+      "title": "我要吹爆，油皮混油皮，都去入",
+      "likes": "1414",
+      "collects": "809",
+      "source_url": "https://www.xiaohongshu.com/explore/684a1633000000002203484b"
+    },
+    {
+      "title": "未知标题",
+      "likes": 0,
+      "collects": 0,
+      "source_url": "https://www.xiaohongshu.com/explore/f3479df6-a407-48a9-b96e-9bba2b1c2a5a#1776669266876"
+    },
+    {
+      "title": "油皮版化妆全流程（超详细❗❗）",
+      "likes": "1178",
+      "collects": "1084",
+      "source_url": "https://www.xiaohongshu.com/explore/697eafa5000000001a025328"
+    }
+  ],
+  "benchmark_posts": [
+    {
+      "post_id": "68be3b81000000001d002795",
+      "author": "开心的祺云666",
+      "title": "暴汗不脱妆live",
+      "likes": "31",
+      "collects": "15",
+      "comments": "9",
+      "image_count": 0,
+      "content_summary": "",
+      "source_url": "https://www.xiaohongshu.com/explore/68be3b81000000001d002795"
+    },
+    {
+      "post_id": "683df383000000000f03132a",
+      "author": "腿粗也要穿裤子",
+      "title": "一天下来完全不脱妆（室内一直活动）",
+      "likes": "1226",
+      "collects": "919",
+      "comments": "104",
+      "image_count": 0,
+      "content_summary": "",
+      "source_url": "https://www.xiaohongshu.com/explore/683df383000000000f03132a"
+    }
+  ],
+  "comment_pain_points": [],
+  "collected_at": "2026-04-20T07:14:33.259Z",
+  "crawl_timestamp": "2026-04-20T07-14-20",
+  "data_source": {
+    "real_crawl": 1,
+    "reused_raw": 0,
+    "is_mock": 0,
+    "mock_note": ""
+  }
+}

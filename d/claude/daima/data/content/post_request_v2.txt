@@ -1,0 +1,19 @@
+# Post Request Schema (Multi-Image Support)
+
+## 主题信息
+主题：夏天油皮底妆
+角度：踩坑分享
+目标人群：油皮上班族女生
+场景：早高峰通勤 + 办公室空调房 + 下午脱妆
+
+## 图片配置
+source_post_image_count: 3
+target_image_count: 3
+target_image_roles: ["cover", "info_card_1", "info_card_2"]
+
+## 发布配置
+visibility: 仅自己可见
+
+## 兼容旧格式（新版本会自动转换）
+# 旧格式：图片路径：D:/xxx/xxx.png
+# 新格式：target_image_count: 3, target_image_roles: [...]

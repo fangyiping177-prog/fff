@@ -1,0 +1,88 @@
+{
+  "keyword": "夏天油皮底妆",
+  "topic": "美妆-底妆",
+  "angle": "油皮夏日持妆技巧",
+  "hot_titles": [
+    {
+      "title": "暴汗不脱妆live",
+      "likes": "31",
+      "collects": "15",
+      "source_url": "https://www.xiaohongshu.com/explore/68be3b81000000001d002795"
+    },
+    {
+      "title": "瑕疵皮暴汗两小时的底妆",
+      "likes": "322",
+      "collects": "109",
+      "source_url": "https://www.xiaohongshu.com/explore/68591afc000000002203e0c3"
+    },
+    {
+      "title": "一天下来完全不脱妆（室内一直活动）",
+      "likes": "1226",
+      "collects": "920",
+      "source_url": "https://www.xiaohongshu.com/explore/683df383000000000f03132a"
+    },
+    {
+      "title": "我居然只用3步就得到了这样清透发亮的底妆！",
+      "likes": "5251",
+      "collects": "4768",
+      "source_url": "https://www.xiaohongshu.com/explore/69aba01e000000001b01ce62"
+    },
+    {
+      "title": "油皮混油夏天持妆大法[得意R]",
+      "likes": "1425",
+      "collects": "1187",
+      "source_url": "https://www.xiaohongshu.com/explore/68a33b54000000001c030da1"
+    },
+    {
+      "title": "我要吹爆，油皮混油皮，都去入",
+      "likes": "1414",
+      "collects": "809",
+      "source_url": "https://www.xiaohongshu.com/explore/684a1633000000002203484b"
+    },
+    {
+      "title": "未知标题",
+      "likes": 0,
+      "collects": 0,
+      "source_url": "https://www.xiaohongshu.com/explore/d8489bc5-6200-493a-9219-10f95d60599f#1776682687017"
+    },
+    {
+      "title": "带妆8小时 油皮底妆最成功的一次！",
+      "likes": "179",
+      "collects": "199",
+      "source_url": "https://www.xiaohongshu.com/explore/68bbee83000000001d01ce29"
+    }
+  ],
+  "benchmark_posts": [
+    {
+      "post_id": "68be3b81000000001d002795",
+      "author": "开心的祺云666",
+      "title": "暴汗不脱妆live",
+      "likes": "31",
+      "collects": "15",
+      "comments": "9",
+      "image_count": 0,
+      "content_summary": "",
+      "source_url": "https://www.xiaohongshu.com/explore/68be3b81000000001d002795"
+    },
+    {
+      "post_id": "68591afc000000002203e0c3",
+      "author": "爆爆辣米粉",
+      "title": "瑕疵皮暴汗两小时的底妆",
+      "likes": "322",
+      "collects": "109",
+      "comments": "18",
+      "image_count": 0,
+      "content_summary": "",
+      "source_url": "https://www.xiaohongshu.com/explore/68591afc000000002203e0c3"
+    }
+  ],
+  "comment_pain_points": [],
+  "collected_at": "2026-04-20T10:58:13.230Z",
+  "crawl_timestamp": "2026-04-20T10-58-00",
+  "data_source": {
+    "real_crawl": 1,
+    "reused_raw": 0,
+    "is_mock": 0,
+    "mock_note": ""
+  }
+}

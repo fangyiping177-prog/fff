@@ -1,0 +1,23 @@
+﻿{
+    "recent_titles":  [
+                          "油皮脱妆的元凶居然不是粉底液！",
+                          "油皮在空调房里脱妆更快？我真的没注意到",
+                          "油皮夏天脱妆的元凶找到了｜不是粉底的锅",
+                          "油皮脱妆的元凶居然不是粉底液！"
+                      ],
+    "deduped_title":  "到下午才发现，真正让脸发灰的不是出油",
+    "first_sentence_dedup_triggered":  false,
+    "title_variation_used":  false,
+    "recent_first_sentences":  [
+                                   "我以前一直先怪粉底，后来才发现不是这回事。",
+                                   "有次下午照镜子我才反应过来。",
+                                   "后来才发现问题根本不在产品上。",
+                                   "我之前真的把重点放错了。"
+                               ],
+    "original_title":  "到下午才发现，真正让脸发灰的不是出油",
+    "deduped_first_sentence":  "我以前真的是一有问题就先怪粉底。",
+    "dedup_triggered":  false,
+    "title_dedup_triggered":  false,
+    "first_sentence_variation_used":  false,
+    "original_first_sentence":  "我以前真的是一有问题就先怪粉底。"
+}

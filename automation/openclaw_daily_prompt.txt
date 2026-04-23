@@ -1,0 +1,30 @@
+请帮我完成以下自动发帖任务：
+
+1. 检查 xiaohongshu-mcp 是否在运行（检查端口 18060）
+   - 如果没有运行，就启动：D:\claude\xhs-auto\tools\xiaohongshu-mcp\release\xiaohongshu-mcp-windows-amd64.exe -headless=false
+
+2. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\01-风格规则\风格规则.md
+3. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\02-选题池\选题池.md
+4. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\03-爆文拆解\爆文拆解.md
+5. 读取 D:\claude\xhs-auto\content\post_request.txt 获取本次发布需求
+6. 读取 D:\claude\xhs-auto\drafts\ 目录下已有草稿，了解历史内容
+7. 按知识库规则生成小红书文案：
+   - 遵守风格规则（真实、口语化、实用、不像广告）
+   - 参考选题池选角度
+   - 参考爆文拆解写标题、开头、结构
+   - 不要重复历史草稿的标题、开头、结构、标签
+   - 输出3个不同标题
+   - 输出2个不同大纲
+   - 最终采用1篇正文
+   - 生成5个标签
+8. 调用 xiaohongshu-mcp 的 publish_content 工具发布
+   - 图片路径：从 post_request.txt 读取
+   - visibility：从 post_request.txt 读取
+   - is_original: false
+9. 发布完成后，把以下信息写入 D:\claude\xhs-auto\logs\openclaw_daily.log：
+   - 执行时间
+   - 最终采用的标题
+   - 采用的角度
+   - 最终的5个标签
+   - 发布结果（成功/失败）
+10. 告诉我最终采用了哪个标题、哪个角度、哪组标签

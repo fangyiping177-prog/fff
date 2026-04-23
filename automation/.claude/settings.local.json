@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node crawl_xhs_sources.js 油皮粉底液推荐)",
+      "Bash(node normalize_xhs_knowledge.js 油皮粉底液推荐)",
+      "Bash(node write_obsidian_knowledge.js 油皮粉底液推荐)",
+      "Bash(node normalize_xhs_knowledge.js --input knowledge-output/raw/夏天持妆底妆-2026-04-20T11-39-29.raw.json 夏天持妆底妆)",
+      "Bash(node write_obsidian_knowledge.js --input knowledge-output/normalized/夏天持妆底妆-2026-04-20T11-40-51.normalized.json 夏天持妆底妆)",
+      "Bash(node crawl_xhs_sources.js 油痘肌遮瑕)",
+      "Bash(node normalize_xhs_knowledge.js --input knowledge-output/raw/瑕疵皮底妆-2026-04-20T11-43-45.raw.json 瑕疵皮底妆)",
+      "Bash(node normalize_xhs_knowledge.js --input knowledge-output/raw/油皮粉底液推荐-2026-04-20T11-58-07.raw.json 油皮粉底液推荐)"
+    ]
+  }
+}

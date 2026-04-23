@@ -1,0 +1,23 @@
+﻿{
+    "images":  [
+                   {
+                       "role":  "cover",
+                       "description":  "Cover image - realistic lifestyle photo",
+                       "index":  0
+                   },
+                   {
+                       "role":  "info_card_1",
+                       "description":  "Info card - pain points",
+                       "index":  1
+                   },
+                   {
+                       "role":  "info_card_2",
+                       "description":  "Info card - methods",
+                       "index":  2
+                   }
+               ],
+    "opening_hook_style":  "question",
+    "content_structure":  "problem_solution",
+    "estimated_read_time":  "1-2 minutes",
+    "source_post_image_count":  3
+}

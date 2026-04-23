@@ -1,0 +1,40 @@
+请帮我完成以下任务：
+
+1. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\01-风格规则\风格规则.md
+2. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\02-选题池\选题池.md
+3. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\03-爆文拆解\爆文拆解.md
+4. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\04-热点素材库\热门标题\*.md（如果有多个，取最新的一个）
+5. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\04-热点素材库\评论痛点\*.md（如果有多个，取最新的一个）
+6. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\04-热点素材库\对标笔记\*.md（如果有多个，取最新的一个）
+7. 读取 D:\claude\xhs-auto\content\post_request.txt 获取本次发布需求
+8. 读取 D:\claude\xhs-auto\drafts\ 目录下已有草稿，了解历史内容
+9. 按知识库规则生成小红书文案：
+   - 遵守风格规则（真实、口语化、实用、不像广告）
+   - 参考选题池选角度
+   - 参考爆文拆解写标题、开头、结构
+   - 参考热门标题规律拟标题（但不要照抄）
+   - 参考评论痛点写用户关心的内容（用用户原声表达）
+   - 参考对标笔记的优点（但不要照抄，要自己重新组织）
+   - 不要重复历史草稿的标题、开头、结构、标签
+   - 输出3个不同标题
+   - 输出2个不同大纲
+   - 最终采用1篇正文
+   - 生成5个标签
+10. 调用 xiaohongshu-mcp 的 publish_content 工具发布
+    - 图片路径：从 post_request.txt 读取
+    - visibility：从 post_request.txt 读取
+    - is_original: false
+11. 发布完成后，无论成功还是失败，都自动把结果追加写入 D:\claude\xhs-auto\content\posting_log.txt，格式如下：
+
+====================
+日期：{当前日期，格式如 2026-04-19}
+主题：{从 post_request.txt 读取}
+角度：{从 post_request.txt 读取}
+标题：{最终发布使用的标题}
+图片：{从 post_request.txt 读取}
+可见范围：{从 post_request.txt 读取}
+是否发布成功：{成功或失败}
+链接/备注：{如果成功写"已发布"，如果失败写报错原文}
+================================
+
+12. 告诉我最终采用了哪个标题、哪个角度、哪组标签

@@ -1,0 +1,90 @@
+{
+  "keyword": "瑕疵皮底妆",
+  "topic": "美妆-底妆",
+  "angle": "油皮夏日持妆技巧",
+  "topic_category": "底妆",
+  "keyword_group": "瑕疵皮底妆",
+  "hot_titles": [
+    {
+      "title": "重度毛孔瑕疵皮|和毛孔和解的一天",
+      "likes": "45",
+      "collects": "9",
+      "source_url": "https://www.xiaohongshu.com/explore/693fda23000000001e00ebda"
+    },
+    {
+      "title": "大毛孔瑕疵皮｜不加美颜滤镜的真实妆效～",
+      "likes": "1491",
+      "collects": "642",
+      "source_url": "https://www.xiaohongshu.com/explore/6938060b000000000d00e7ab"
+    },
+    {
+      "title": "化妆怎么开智：瑕疵皮化妆全流程",
+      "likes": "8103",
+      "collects": "6781",
+      "source_url": "https://www.xiaohongshu.com/explore/69b25b3e000000000b036eca"
+    },
+    {
+      "title": "新手进！瑕疵皮必学！干净妆容手把手教会！",
+      "likes": "3863",
+      "collects": "2413",
+      "source_url": "https://www.xiaohongshu.com/explore/69286190000000001e025171"
+    },
+    {
+      "title": "瑕疵皮近期最满意的底妆",
+      "likes": "1352",
+      "collects": "302",
+      "source_url": "https://www.xiaohongshu.com/explore/682d5b490000000023014eab"
+    },
+    {
+      "title": "瑕疵皮油痘肌带妆10小时真实无美颜",
+      "likes": "67",
+      "collects": "9",
+      "source_url": "https://www.xiaohongshu.com/explore/68a1c068000000001d029340"
+    },
+    {
+      "title": "未知标题",
+      "likes": 0,
+      "collects": 0,
+      "source_url": "https://www.xiaohongshu.com/explore/410b56f2-a39d-4e82-8081-cedf27df51dc#1776685443780"
+    },
+    {
+      "title": "毛孔大又怎样",
+      "likes": "570",
+      "collects": "220",
+      "source_url": "https://www.xiaohongshu.com/explore/681c6acb0000000012000793"
+    }
+  ],
+  "benchmark_posts": [
+    {
+      "post_id": "693fda23000000001e00ebda",
+      "author": "77",
+      "title": "重度毛孔瑕疵皮|和毛孔和解的一天",
+      "likes": "45",
+      "collects": "9",
+      "comments": "11",
+      "image_count": 0,
+      "content_summary": "",
+      "source_url": "https://www.xiaohongshu.com/explore/693fda23000000001e00ebda"
+    },
+    {
+      "post_id": "6938060b000000000d00e7ab",
+      "author": "珍珠珠起床了",
+      "title": "大毛孔瑕疵皮｜不加美颜滤镜的真实妆效～",
+      "likes": "1491",
+      "collects": "642",
+      "comments": "47",
+      "image_count": 0,
+      "content_summary": "",
+      "source_url": "https://www.xiaohongshu.com/explore/6938060b000000000d00e7ab"
+    }
+  ],
+  "comment_pain_points": [],
+  "collected_at": "2026-04-20T11:44:22.068Z",
+  "crawl_timestamp": "2026-04-20T11-43-45",
+  "data_source": {
+    "real_crawl": 1,
+    "reused_raw": 0,
+    "is_mock": 0,
+    "mock_note": ""
+  }
+}

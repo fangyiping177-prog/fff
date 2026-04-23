@@ -1,0 +1,60 @@
+# Real Cover Prompt Variants A/B/C
+# Three versions for testing realistic Xiaohongshu cover images
+
+---
+
+## Version A: Conservative Optimization (保守优化版)
+
+Building on current success, adding slight realism improvements.
+
+```
+A young Asian woman with light natural makeup, standing casually in a simple bedroom with light-colored wall background, natural window light from the side, soft diffused lighting, front-facing portrait close-up, wearing casual home clothes, holding a skincare product naturally, slight smile, approachable expression, realistic skin texture visible, slight imperfections, not overly polished, not commercial, not studio lighting, not professional backdrop, candid everyday look
+```
+
+**Best for**: Small improvements while maintaining current quality
+
+---
+
+## Version B: Phone Snapshot Style (手机随手拍版)
+
+Emphasizing phone camera feel, slight imperfections, natural state.
+
+```
+Young Asian woman, casual phone photo style, slightly off-center composition, standing in front of bedroom mirror or light wall, natural indoor window light, soft and slightly uneven lighting like real phone camera, wearing casual home clothes, light natural makeup, relaxed not posed, slight smile, looking at camera, skin texture visible with tiny blemishes, small imperfections in framing, not perfect composition, not studio quality, not commercial, not poster-like, realistic lifestyle shot, like a friend taking photo with phone
+```
+
+**Best for**: Maximum authenticity, looks like real user post
+
+---
+
+## Version C: Enhanced Lifestyle (生活感加强版)
+
+Emphasizing life traces, slight clutter, real indoor atmosphere.
+
+```
+Young Asian woman in everyday home environment, slightly messy countertop with skincare products and makeup bag visible in frame, natural window light casting soft shadows, realistic apartment bedroom setting, wearing comfortable home clothes, light natural makeup, doing morning routine, holding product casually, not staged, not overly arranged, slight disorganization like real life, front-facing portrait, soft natural shadows, skin texture with slight imperfections, not perfect, not retouched, not professional lighting, not commercial, authentic moment captured, like a spontaneous morning selfie
+```
+
+**Best for**: Strong lifestyle feel, relatable everyday content
+
+---
+
+## Usage
+
+To test any version with generate_one_image_test.ps1:
+
+1. Copy the desired prompt
+2. Replace the $prompt variable in the script
+3. Run: `.\generate_one_image_test.ps1`
+
+Or manually test with your preferred method.
+
+---
+
+## Quick Comparison
+
+| Version | Realism Level | Commercial Feel | Lifestyle Feel | Best For |
+|---------|---------------|-----------------|----------------|----------|
+| A | Medium | Low | Medium | Safe improvement |
+| B | High | Very Low | High | Authentic look |
+| C | High | Very Low | Very High | Relatable content |

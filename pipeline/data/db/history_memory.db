@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "created": 1776933338088,
+  "data": [
+    {
+      "title": "对比之后才发现，之前都搞错了",
+      "title_prefix": "对比之后",
+      "hook": "我一直以为多喷点保湿就能搞定。",
+      "body_summary": "是不是经常遇到这种情况：早上化好的妆，一到下午就惨不忍睹?别急，我来告诉你原因。\n\nQ：为什么会脱妆",
+      "image_prompt": "Casual iPhone snapshot of a young Asian woman, bed",
+      "category": "beauty",
+      "content_type": "experience",
+      "publish_time": 1776948828314,
+      "post_id": "post_1_1776948762915",
+      "xhs_url": "https://www.xiaohongshu.com/explore/post_1_1776948762915"
+    },
+    {
+      "title": "别再这样做了，真的会脱妆",
+      "title_prefix": "别再这样",
+      "hook": "想早上多睡几分钟，但底妆又不能太马虎。",
+      "body_summary": "只需要3步，别再搞那么复杂。油皮持妆真的不需要那么多产品。\n\n1. 妆前：控油妆前乳。只要这一步，不",
+      "image_prompt": "Casual iPhone snapshot of a young Asian woman, van",
+      "category": "beauty",
+      "content_type": "experience",
+      "publish_time": 1776948828314,
+      "post_id": "post_2_1776948762916",
+      "xhs_url": "https://www.xiaohongshu.com/explore/post_2_1776948762916"
+    },
+    {
+      "title": "从惨不忍睹到干净出门，我做对了什么",
+      "title_prefix": "从惨不忍",
+      "hook": "其实问题根本不在产品上。",
+      "body_summary": "先说问题：我在夏天最怕的就是底妆撑不住。早上出门还好好的，一到下午就各种问题。\n\n为什么会这样：主要",
+      "image_prompt": "Casual iPhone snapshot of a young Asian woman, com",
+      "category": "beauty",
+      "content_type": "experience",
+      "publish_time": 1776948828314,
+      "post_id": "post_3_1776948762921",
+      "xhs_url": "https://www.xiaohongshu.com/explore/post_3_1776948762921"
+    },
+    {
+      "title": "这几个错误做法，害惨了多少人的底妆",
+      "title_prefix": "这几个错",
+      "hook": "以为早上弄好就行了，谁能想到下午就垮了。",
+      "body_summary": "夏天底妆最容易遇到的问题就是脱妆、斑驳、油光。这几点真的让人很崩溃。\n\n原因分析：主要是因为出油后粉",
+      "image_prompt": "Casual iPhone snapshot of a young Asian woman, han",
+      "category": "beauty",
+      "content_type": "experience",
+      "publish_time": 1776948828314,
+      "post_id": "post_4_1776948762925",
+      "xhs_url": "https://www.xiaohongshu.com/explore/post_4_1776948762925"
+    },
+    {
+      "title": "踩过坑之后终于明白",
+      "title_prefix": "踩过坑之",
+      "hook": "我以前总在这件事上踩坑，终于长记性了。",
+      "body_summary": "我之前也是一直换粉底，觉得是产品的问题。后来换多了才发现，真正影响持妆的不是粉底本身，而是前面的步骤",
+      "image_prompt": "Casual iPhone snapshot of a young Asian woman, bat",
+      "category": "beauty",
+      "content_type": "scene",
+      "publish_time": 1776948828314,
+      "post_id": "post_5_1776948762929",
+      "xhs_url": "https://www.xiaohongshu.com/explore/post_5_1776948762929"
+    }
+  ],
+  "updated": 1776948828314
+}

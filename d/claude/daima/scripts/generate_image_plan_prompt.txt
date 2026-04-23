@@ -1,0 +1,31 @@
+请帮我完成以下任务：
+
+1. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\01-风格规则\风格规则.md
+2. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\03-爆文拆解\爆文拆解.md
+3. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\05-图片策略库\封面风格\*.md（取最新的一个）
+4. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\05-图片策略库\配图结构\*.md（取最新的一个）
+5. 读取 D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\05-图片策略库\视觉元素\*.md（取最新的一个）
+6. 读取 D:\claude\xhs-auto\content\post_request.txt 获取主题、人群、场景
+7. 读取 D:\claude\xhs-auto\content\image_request.txt 获取图片数量、风格要求
+
+**重要：同时读取 GPT-Image-2 提示词模板库作为风格参考**
+8. 读取 D:\claude\xhs-auto\prompts\image_templates\人像风格.md
+9. 读取 D:\claude\xhs-auto\prompts\image_templates\海报插画.md
+10. 读取 D:\claude\xhs-auto\prompts\image_templates\UI截图.md
+
+8. 根据以上信息，输出一篇小红书笔记对应的图片方案（共5张），每张包含：
+   - 第几张（1-5）
+   - 用途（封面/过程/结果/细节/总结）
+   - 画面内容（具体描述）
+   - 主要元素（人物、产品、场景等）
+   - 是否有文字（是/否）
+   - 适合风格（AI生成/信息卡/模板图/实拍）
+   - 为什么这样安排（设计理由）
+
+9. 额外输出：
+   - 整体图片策略
+   - 封面图重点
+   - 哪几张适合 AI 生成
+   - 哪几张更适合做信息卡/模板图
+
+10. 将完整方案保存到：D:\claude\xhs-auto\assets\image-plans\{主题}-图片方案.md

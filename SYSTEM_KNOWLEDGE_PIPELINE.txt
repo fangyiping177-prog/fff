@@ -1,0 +1,120 @@
+# 小红书内容生产系统 - 完整工作流程 v2
+
+## 项目路径
+D:\claude\xhs-auto
+
+---
+
+## 一、知识库模块文件清单
+
+### PowerShell 版（新增）
+| 文件 | 作用 |
+|------|------|
+| `automation/crawl_xhs_sources.ps1` | 抓取模块 PS |
+| `automation/normalize_xhs_knowledge.ps1` | 清洗模块 PS |
+| `automation/write_obsidian_knowledge.ps1` | 写入模块 PS |
+
+### JavaScript 版（原有）
+| 文件 | 作用 |
+|------|------|
+| `automation/crawl_xhs_sources.js` | 抓取模块 JS |
+| `automation/normalize_xhs_knowledge.js` | 清洗模块 JS |
+| `automation/write_obsidian_knowledge.js` | 写入模块 JS |
+| `automation/run_knowledge_pipeline.ps1` | 流水线调度（调用JS） |
+
+---
+
+## 二、主用实现确认
+
+**当前主用实现**: JavaScript 版（JS版）
+
+**证据**:
+- `run_knowledge_pipeline.ps1` 里面调用的是 `.js` 文件
+- 运行 `.\run_knowledge_pipeline.ps1` 实际执行的是 JS 脚本
+
+---
+
+## 三、输出目录（真实路径）
+
+### Raw JSON 输出目录
+```
+D:\claude\xhs-auto\knowledge-output\temp\
+```
+具体文件：
+- `D:\claude\xhs-auto\knowledge-output\temp\夏天油皮底妆-raw-1776619543376.json`
+- `D:\claude\xhs-auto\knowledge-output\temp\夏天油皮底妆-raw-1776619559976.json`
+
+### Normalized JSON 输出目录
+```
+D:\claude\xhs-auto\knowledge-output\
+```
+具体文件：
+- `D:\claude\xhs-auto\knowledge-output\夏天油皮底妆-normalized-1776619543410.json`
+- `D:\claude\xhs-auto\knowledge-output\夏天油皮底妆-normalized-1776619569484.json`
+
+### Obsidian Markdown 输出目录
+```
+D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\04-热点素材库\
+```
+具体文件：
+- `D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\04-热点素材库\热门标题\夏天油皮底妆-热门标题.md`
+- `D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\04-热点素材库\评论痛点\夏天油皮底妆-评论痛点.md`
+- `D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\04-热点素材库\对标笔记\夏天油皮底妆-对标笔记.md`
+
+---
+
+## 四、本次最小验证实际生成的文件
+
+### 1. Raw JSON（2个）
+```
+D:\claude\xhs-auto\knowledge-output\temp\夏天油皮底妆-raw-1776619543376.json
+D:\claude\xhs-auto\knowledge-output\temp\夏天油皮底妆-raw-1776619559976.json
+```
+
+### 2. Normalized JSON（2个）
+```
+D:\claude\xhs-auto\knowledge-output\夏天油皮底妆-normalized-1776619543410.json
+D:\claude\xhs-auto\knowledge-output\夏天油皮底妆-normalized-1776619569484.json
+```
+
+### 3. Obsidian Markdown（3个）
+```
+D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\04-热点素材库\热门标题\夏天油皮底妆-热门标题.md
+D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\04-热点素材库\评论痛点\夏天油皮底妆-评论痛点.md
+D:\claude\xhs-auto\obsidian-sync\xhs-knowledge\04-热点素材库\对标笔记\夏天油皮底妆-对标笔记.md
+```
+
+---
+
+## 五、运行命令
+
+```powershell
+cd D:\claude\xhs-auto\automation
+.\run_knowledge_pipeline.ps1 -Keyword "夏天油皮底妆"
+```
+
+---
+
+## 六、关键文件内容说明
+
+### run_knowledge_pipeline.ps1 内容
+- 位置：`D:\claude\xhs-auto\automation\run_knowledge_pipeline.ps1`
+- 存在：✅ 真实存在
+- 功能：调度 JS 版脚本完成 crawl -> normalize -> write 全流程
+
+### 统一 JSON 结构（包含字段）
+- keyword
+- topic
+- angle
+- title
+- source_type
+- source_url
+- opening_hook
+- hook_type
+- pain_points
+- image_count
+- image_roles
+- structure
+- reusable_phrases
+- comments_summary
+- collected_at

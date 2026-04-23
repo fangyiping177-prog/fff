@@ -1,0 +1,30 @@
+# 图片生成说明
+
+## 推荐使用 PowerShell 版
+
+现在推荐使用 PowerShell 版本的图片生成脚本，比 Node.js 版本更稳定。
+
+### 运行命令
+
+```powershell
+cd D:\claude\xhs-auto\automation
+.\generate_images_from_api.ps1 -Theme "夏天油皮底妆"
+```
+
+### 生成图片保存位置
+
+`D:\claude\xhs-auto\assets\generated-images\`
+
+### 换主题
+
+修改 `assets\image-prompts\{主题}-AI出图提示词.md` 文件
+
+---
+
+## 文件说明
+
+| 文件 | 说明 |
+|------|------|
+| `automation/generate_images_from_api.ps1` | PowerShell 版主脚本（推荐） |
+| `automation/generate_images_from_api.js` | Node.js 版（不再维护） |
+| `automation/generate_images_ps_readme.md` | PowerShell 版使用说明 |

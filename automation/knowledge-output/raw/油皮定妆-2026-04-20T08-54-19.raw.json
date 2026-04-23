@@ -1,0 +1,88 @@
+{
+  "keyword": "油皮定妆",
+  "topic": "美妆-底妆",
+  "angle": "油皮夏日持妆技巧",
+  "hot_titles": [
+    {
+      "title": "散粉整理，都在这了，随便问",
+      "likes": "338",
+      "collects": "141",
+      "source_url": "https://www.xiaohongshu.com/explore/69c3af29000000001e00f595"
+    },
+    {
+      "title": "散粉和粉饼真的不一样",
+      "likes": "202",
+      "collects": "43",
+      "source_url": "https://www.xiaohongshu.com/explore/69b919e60000000021006e82"
+    },
+    {
+      "title": "一天下来完全不脱妆（室内一直活动）",
+      "likes": "1226",
+      "collects": "919",
+      "source_url": "https://www.xiaohongshu.com/explore/683df383000000000f03132a"
+    },
+    {
+      "title": "未知标题",
+      "likes": "75",
+      "collects": "21",
+      "source_url": "https://www.xiaohongshu.com/explore/69245538000000001b02661f"
+    },
+    {
+      "title": "未知标题",
+      "likes": "361",
+      "collects": "144",
+      "source_url": "https://www.xiaohongshu.com/explore/682bcdc1000000002202bd5c"
+    },
+    {
+      "title": "未知标题",
+      "likes": "1291",
+      "collects": "797",
+      "source_url": "https://www.xiaohongshu.com/explore/68ab1c01000000001c0313a0"
+    },
+    {
+      "title": "未知标题",
+      "likes": 0,
+      "collects": 0,
+      "source_url": "https://www.xiaohongshu.com/explore/5c0c03a3-ad52-48e0-8e56-f13943627497#1776675264849"
+    },
+    {
+      "title": "原相机！定妆和不定妆真的不一样！！",
+      "likes": "224",
+      "collects": "45",
+      "source_url": "https://www.xiaohongshu.com/explore/68d26492000000001202fcee"
+    }
+  ],
+  "benchmark_posts": [
+    {
+      "post_id": "69c3af29000000001e00f595",
+      "author": "Melodia左小左(冲5K粉抽🎁)",
+      "title": "散粉整理，都在这了，随便问",
+      "likes": "338",
+      "collects": "141",
+      "comments": "311",
+      "image_count": 0,
+      "content_summary": "",
+      "source_url": "https://www.xiaohongshu.com/explore/69c3af29000000001e00f595"
+    },
+    {
+      "post_id": "69b919e60000000021006e82",
+      "author": "陈甸甸",
+      "title": "散粉和粉饼真的不一样",
+      "likes": "202",
+      "collects": "43",
+      "comments": "29",
+      "image_count": 0,
+      "content_summary": "",
+      "source_url": "https://www.xiaohongshu.com/explore/69b919e60000000021006e82"
+    }
+  ],
+  "comment_pain_points": [],
+  "collected_at": "2026-04-20T08:54:32.666Z",
+  "crawl_timestamp": "2026-04-20T08-54-19",
+  "data_source": {
+    "real_crawl": 1,
+    "reused_raw": 0,
+    "is_mock": 0,
+    "mock_note": ""
+  }
+}

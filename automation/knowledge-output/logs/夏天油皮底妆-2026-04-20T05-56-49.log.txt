@@ -1,0 +1,3 @@
+[2026-04-20T05:56:49.060Z] [Crawl] 开始抓取 keyword=夏天油皮底妆
+[2026-04-20T05:56:49.095Z] [Crawl] 原始数据已保存: D:\claude\xhs-auto\automation\knowledge-output\raw\夏天油皮底妆-2026-04-20T05-56-49.raw.json
+[2026-04-20T05:56:49.095Z] [Crawl] 数据来源: real_crawl=0, reused_raw=1, is_mock=0

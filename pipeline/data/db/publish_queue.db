@@ -1,0 +1,369 @@
+{
+  "version": 1,
+  "created": 1776933338088,
+  "data": [
+    {
+      "post_id": "post_1_1776948762915",
+      "note_id": "note_001",
+      "category": "beauty",
+      "content_type": "experience",
+      "crowd_tags": [
+        "油皮"
+      ],
+      "title": "对比之后才发现，之前都搞错了",
+      "title_strategy": "做对比",
+      "hook": "我一直以为多喷点保湿就能搞定。",
+      "hook_strategy": "从踩坑开始",
+      "body": "是不是经常遇到这种情况：早上化好的妆，一到下午就惨不忍睹?别急，我来告诉你原因。\n\nQ：为什么会脱妆? A：出油+氧化。\n\nQ：是不是产品不好? A：不一定，可能是方法问题。\n\nQ怎么解决? A：控油妆前+少量粉底+定妆喷雾。\n\n这个组合我用了半年，妆面稳得一批。姐妹们可以试试。",
+      "body_skeleton": "问答式",
+      "intro_pattern": "是不是经常遇到",
+      "comment_content": "大家最关心的几个问题：\n1. 适合多大年龄?\n2. 真的有用吗?\n3. 有副作用吗?",
+      "comment_pain_points": [
+        "适合多大年龄?",
+        "真的有用吗?",
+        "有副作用吗?"
+      ],
+      "comment_content_type": "experience",
+      "reply_suggestions": [
+        "我之前也是这样的，后来改对了就好了",
+        "亲身经历告诉你，真的管用",
+        "我是油皮，用这个方法持妆一整天没问题"
+      ],
+      "reply_content_type": "experience",
+      "cover_prompt": "Casual iPhone snapshot of a young Asian woman, bedroom morning light, subtle makeup wear, 45度侧光, authentic Xiaohongshu lifestyle feeling, not studio",
+      "cover_style": "自然生活感",
+      "cover_angle": "45度侧光",
+      "cover_keywords": [
+        "自然光",
+        "卧室",
+        "早晨"
+      ],
+      "card1_prompt": "Clean comparison style card, 对比 左右 优缺点, white background, minimal design, Xiaohongshu template style",
+      "card1_style": "对比卡片",
+      "card1_keywords": [
+        "对比",
+        "左右",
+        "优缺点"
+      ],
+      "card2_prompt": "Clean checklist style card, 步骤 清单 数字, white background, minimal design, Xiaohongshu template style",
+      "card2_style": "清单卡片",
+      "card2_keywords": [
+        "步骤",
+        "清单",
+        "数字"
+      ],
+      "image_avoid_repeat": {
+        "scene": "bedroom morning light",
+        "angle": "45度侧光",
+        "keywords": [
+          "自然光",
+          "卧室",
+          "早晨",
+          "对比",
+          "左右",
+          "优缺点",
+          "步骤",
+          "清单",
+          "数字"
+        ]
+      },
+      "generate_time": 1776948762914,
+      "status": "pending",
+      "queue_time": 1776948762933,
+      "status_chain": [
+        "generated",
+        "质检通过",
+        "入队列"
+      ]
+    },
+    {
+      "post_id": "post_2_1776948762916",
+      "note_id": "note_002",
+      "category": "beauty",
+      "content_type": "experience",
+      "crowd_tags": [],
+      "title": "别再这样做了，真的会脱妆",
+      "title_strategy": "提醒避坑",
+      "hook": "想早上多睡几分钟，但底妆又不能太马虎。",
+      "hook_strategy": "从需求开始",
+      "body": "只需要3步，别再搞那么复杂。油皮持妆真的不需要那么多产品。\n\n1. 妆前：控油妆前乳。只要这一步，不要叠加精华。\n\n2. 上妆：粉底少量多次。用手指点涂，粉扑拍开。\n\n3. 定妆：散粉+定妆喷雾。先用散粉控油，再用喷雾成膜。\n\n就这三步，坚持下来底妆能多撑4个小时。新手也能学会。",
+      "body_skeleton": "清单式",
+      "intro_pattern": "只需要3步",
+      "comment_content": "大家最关心的几个问题：\n1. 日常要注意什么?\n2. 要坚持多久?\n3. 适合多大年龄?",
+      "comment_pain_points": [
+        "日常要注意什么?",
+        "要坚持多久?",
+        "适合多大年龄?"
+      ],
+      "comment_content_type": "experience",
+      "reply_suggestions": [
+        "亲身经历告诉你，真的管用",
+        "我是油皮，用这个方法持妆一整天没问题",
+        "坚持了三个月，确实有变化"
+      ],
+      "reply_content_type": "experience",
+      "cover_prompt": "Casual iPhone snapshot of a young Asian woman, vanity table top view, subtle makeup wear, 俯视, authentic Xiaohongshu lifestyle feeling, not studio",
+      "cover_style": "精致展示感",
+      "cover_angle": "俯视",
+      "cover_keywords": [
+        "梳妆台",
+        "产品",
+        "极简"
+      ],
+      "card1_prompt": "Clean highlight style card, 重点 高亮 关键词, white background, minimal design, Xiaohongshu template style",
+      "card1_style": "要点卡片",
+      "card1_keywords": [
+        "重点",
+        "高亮",
+        "关键词"
+      ],
+      "card2_prompt": "Clean comparison style card, 对比 左右 优缺点, white background, minimal design, Xiaohongshu template style",
+      "card2_style": "对比卡片",
+      "card2_keywords": [
+        "对比",
+        "左右",
+        "优缺点"
+      ],
+      "image_avoid_repeat": {
+        "scene": "vanity table top view",
+        "angle": "俯视",
+        "keywords": [
+          "梳妆台",
+          "产品",
+          "极简",
+          "重点",
+          "高亮",
+          "关键词",
+          "对比",
+          "左右",
+          "优缺点"
+        ]
+      },
+      "generate_time": 1776948762916,
+      "status": "pending",
+      "queue_time": 1776948762937,
+      "status_chain": [
+        "generated",
+        "质检通过",
+        "入队列"
+      ]
+    },
+    {
+      "post_id": "post_3_1776948762921",
+      "note_id": "note_003",
+      "category": "beauty",
+      "content_type": "experience",
+      "crowd_tags": [],
+      "title": "从惨不忍睹到干净出门，我做对了什么",
+      "title_strategy": "前后变化",
+      "hook": "其实问题根本不在产品上。",
+      "hook_strategy": "先给结论",
+      "body": "先说问题：我在夏天最怕的就是底妆撑不住。早上出门还好好的，一到下午就各种问题。\n\n为什么会这样：主要是因为出油加上氧化，妆面慢慢就扛不住了。我试了很多方法，终于找到管用的。\n\n我的方法：首先是妆前不要涂太厚，其次是用控油妆前，最后用持妆力好的粉底。这三步缺一不可。\n\n现在我早上化完妆，到晚上回家妆面还是完整的。新手不建议学我，能先把基础打好就够用了。",
+      "body_skeleton": "经历分享式",
+      "intro_pattern": "先说问题：",
+      "comment_content": "大家最关心的几个问题：\n1. 真的有用吗?\n2. 有副作用吗?\n3. 日常要注意什么?",
+      "comment_pain_points": [
+        "真的有用吗?",
+        "有副作用吗?",
+        "日常要注意什么?"
+      ],
+      "comment_content_type": "experience",
+      "reply_suggestions": [
+        "我是油皮，用这个方法持妆一整天没问题",
+        "坚持了三个月，确实有变化",
+        "这个方法适合大多数人，你可以试试"
+      ],
+      "reply_content_type": "experience",
+      "cover_prompt": "Casual iPhone snapshot of a young Asian woman, comparison shot, subtle makeup wear, 平视, authentic Xiaohongshu lifestyle feeling, not studio",
+      "cover_style": "对比冲击感",
+      "cover_angle": "平视",
+      "cover_keywords": [
+        "对比",
+        "beforeafter",
+        "左右"
+      ],
+      "card1_prompt": "Clean step_by_step style card, 步骤 教程 顺序, white background, minimal design, Xiaohongshu template style",
+      "card1_style": "步骤卡片",
+      "card1_keywords": [
+        "步骤",
+        "教程",
+        "顺序"
+      ],
+      "card2_prompt": "Clean highlight style card, 重点 高亮 关键词, white background, minimal design, Xiaohongshu template style",
+      "card2_style": "要点卡片",
+      "card2_keywords": [
+        "重点",
+        "高亮",
+        "关键词"
+      ],
+      "image_avoid_repeat": {
+        "scene": "comparison shot",
+        "angle": "平视",
+        "keywords": [
+          "对比",
+          "beforeafter",
+          "左右",
+          "步骤",
+          "教程",
+          "顺序",
+          "重点",
+          "高亮",
+          "关键词"
+        ]
+      },
+      "generate_time": 1776948762921,
+      "status": "pending",
+      "queue_time": 1776948762941,
+      "status_chain": [
+        "generated",
+        "质检通过",
+        "入队列"
+      ]
+    },
+    {
+      "post_id": "post_4_1776948762925",
+      "note_id": "note_004",
+      "category": "beauty",
+      "content_type": "experience",
+      "crowd_tags": [],
+      "title": "这几个错误做法，害惨了多少人的底妆",
+      "title_strategy": "提醒避坑",
+      "hook": "以为早上弄好就行了，谁能想到下午就垮了。",
+      "hook_strategy": "从对比反差开始",
+      "body": "夏天底妆最容易遇到的问题就是脱妆、斑驳、油光。这几点真的让人很崩溃。\n\n原因分析：主要是因为出油后粉底氧化，加上温度高，妆面就慢慢垮了。不是产品的问题，是方法没对。\n\n解决办法：1. 妆前用控油产品 2. 粉底少量多次 3. 最后用定妆喷雾。这三步坚持下来，妆面稳很多。\n\n适合谁：适合油皮和混油皮，干皮可能要调整。效果因人而异，仅供参考。",
+      "body_skeleton": "问题导向式",
+      "intro_pattern": "夏天底妆最容易遇到的问题是",
+      "comment_content": "大家最关心的几个问题：\n1. 要坚持多久?\n2. 适合多大年龄?\n3. 真的有用吗?",
+      "comment_pain_points": [
+        "要坚持多久?",
+        "适合多大年龄?",
+        "真的有用吗?"
+      ],
+      "comment_content_type": "experience",
+      "reply_suggestions": [
+        "坚持了三个月，确实有变化",
+        "这个方法适合大多数人，你可以试试",
+        "我之前也是这样的，后来改对了就好了"
+      ],
+      "reply_content_type": "experience",
+      "cover_prompt": "Casual iPhone snapshot of a young Asian woman, hands holding product, subtle makeup wear, 侧拍, authentic Xiaohongshu lifestyle feeling, not studio",
+      "cover_style": "手部特写感",
+      "cover_angle": "侧拍",
+      "cover_keywords": [
+        "手拿",
+        "特写",
+        "质感"
+      ],
+      "card1_prompt": "Clean tips style card, 小技巧 建议 注意, white background, minimal design, Xiaohongshu template style",
+      "card1_style": "tips卡片",
+      "card1_keywords": [
+        "小技巧",
+        "建议",
+        "注意"
+      ],
+      "card2_prompt": "Clean step_by_step style card, 步骤 教程 顺序, white background, minimal design, Xiaohongshu template style",
+      "card2_style": "步骤卡片",
+      "card2_keywords": [
+        "步骤",
+        "教程",
+        "顺序"
+      ],
+      "image_avoid_repeat": {
+        "scene": "hands holding product",
+        "angle": "侧拍",
+        "keywords": [
+          "手拿",
+          "特写",
+          "质感",
+          "小技巧",
+          "建议",
+          "注意",
+          "步骤",
+          "教程",
+          "顺序"
+        ]
+      },
+      "generate_time": 1776948762925,
+      "status": "pending",
+      "queue_time": 1776948762945,
+      "status_chain": [
+        "generated",
+        "质检通过",
+        "入队列"
+      ]
+    },
+    {
+      "post_id": "post_5_1776948762929",
+      "note_id": "note_005",
+      "category": "beauty",
+      "content_type": "scene",
+      "crowd_tags": [],
+      "title": "踩过坑之后终于明白",
+      "title_strategy": "经验分享",
+      "hook": "我以前总在这件事上踩坑，终于长记性了。",
+      "hook_strategy": "从自己经历开始",
+      "body": "我之前也是一直换粉底，觉得是产品的问题。后来换多了才发现，真正影响持妆的不是粉底本身，而是前面的步骤。\n\n对比一下：用了三年的粉底，换了十几个，最后发现方法对的话，普通粉底也能持妆一整天。\n\n差别在于：1. 妆前控油 2. 上妆手法 3. 定妆。这三点比换产品重要一万倍。\n\n适合谁：如果是跟我一样的油皮，真的建议先调方法再换产品，省钱效果又好。",
+      "body_skeleton": "对比反思式",
+      "intro_pattern": "我之前也是一直换",
+      "comment_content": "大家最关心的几个问题：\n1. 有副作用吗?\n2. 日常要注意什么?\n3. 要坚持多久?",
+      "comment_pain_points": [
+        "有副作用吗?",
+        "日常要注意什么?",
+        "要坚持多久?"
+      ],
+      "comment_content_type": "scene",
+      "reply_suggestions": [
+        "这个方法适合大多数人，你可以试试",
+        "我之前也是这样的，后来改对了就好了",
+        "亲身经历告诉你，真的管用"
+      ],
+      "reply_content_type": "scene",
+      "cover_prompt": "Casual iPhone snapshot of a young Asian woman, bathroom mirror, subtle makeup wear, 特写, authentic Xiaohongshu lifestyle feeling, not studio",
+      "cover_style": "场景代入感",
+      "cover_angle": "特写",
+      "cover_keywords": [
+        "浴室",
+        "镜子",
+        "日常"
+      ],
+      "card1_prompt": "Clean checklist style card, 步骤 清单 数字, white background, minimal design, Xiaohongshu template style",
+      "card1_style": "清单卡片",
+      "card1_keywords": [
+        "步骤",
+        "清单",
+        "数字"
+      ],
+      "card2_prompt": "Clean tips style card, 小技巧 建议 注意, white background, minimal design, Xiaohongshu template style",
+      "card2_style": "tips卡片",
+      "card2_keywords": [
+        "小技巧",
+        "建议",
+        "注意"
+      ],
+      "image_avoid_repeat": {
+        "scene": "bathroom mirror",
+        "angle": "特写",
+        "keywords": [
+          "浴室",
+          "镜子",
+          "日常",
+          "步骤",
+          "清单",
+          "数字",
+          "小技巧",
+          "建议",
+          "注意"
+        ]
+      },
+      "generate_time": 1776948762929,
+      "status": "pending",
+      "queue_time": 1776948762949,
+      "status_chain": [
+        "generated",
+        "质检通过",
+        "入队列"
+      ]
+    }
+  ],
+  "updated": 1776948762949
+}

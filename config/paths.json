@@ -1,0 +1,22 @@
+{
+  "base_dir": "D:/claude/xhs-auto",
+  "content_dir": "D:/claude/xhs-auto/content",
+  "drafts_dir": "D:/claude/xhs-auto/drafts",
+  "logs_dir": "D:/claude/xhs-auto/logs",
+  "automation_dir": "D:/claude/xhs-auto/automation",
+  "scripts_dir": "D:/claude/xhs-auto/scripts",
+  "assets_dir": "D:/claude/xhs-auto/assets",
+  "knowledge_dir": "D:/claude/xhs-auto/obsidian-sync/xhs-knowledge",
+  "knowledge_subdirs": {
+    "style": "01-风格规则",
+    "topics": "02-选题池",
+    "viral": "03-爆文拆解",
+    "hot": "04-热点素材库"
+  },
+  "mcp": {
+    "tool_dir": "D:/claude/xhs-auto/tools/xiaohongshu-mcp/release",
+    "exe": "xiaohongshu-mcp-windows-amd64.exe",
+    "port": 18060
+  },
+  "post_request": "content/post_request.txt"
+}
