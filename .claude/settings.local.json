@@ -45,7 +45,20 @@
       "Bash(ls -la D:/claude/xhs-auto/*.md)",
       "Bash(node --check crawler/index.js)",
       "Bash(node crawl_xhs.js)",
-      "Bash(timeout 15 npx electron .)"
+      "Bash(timeout 15 npx electron .)",
+      "Bash(timeout 8 node api/scraper-server.js)",
+      "Bash(pkill -f \"scraper-server\")",
+      "Bash(node api/scraper-server.js)",
+      "Bash(pkill -f scraper-server)",
+      "Bash(pkill -f \"node api\")",
+      "Bash(pkill -f node)",
+      "Bash(lsof -i:18070)",
+      "Bash(npx electron:*)",
+      "Bash(tasklist)",
+      "Bash(findstr -i electron)",
+      "Bash(npx electron-builder:*)",
+      "Bash(\"D:/claude/xhs-auto/release/win-unpacked/XHS自动发布.exe\" --no-sandbox)",
+      "Bash(findstr -i \"XHS\")"
     ]
   }
 }

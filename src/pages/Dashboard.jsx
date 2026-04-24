@@ -1,10 +1,10 @@
 import React from 'react';
 
-function Dashboard({ stats, onRefresh }) {
+function Dashboard({ stats, onRefresh, onNavigate }) {
   const defaultStats = {
     todayScrape: 0,
     todayClean: 0,
-    today入库: 0,
+    todayStored: 0,
     todayGenerate: 0,
     pendingPublish: 0,
     publishedToday: 0
@@ -47,7 +47,7 @@ function Dashboard({ stats, onRefresh }) {
           <div className="stat-label">今日清洗</div>
         </div>
         <div className="stat-card">
-          <div className="stat-value">{s.today入库}</div>
+          <div className="stat-value">{s.todayStored}</div>
           <div className="stat-label">今日入库</div>
         </div>
         <div className="stat-card">
@@ -73,7 +73,7 @@ function Dashboard({ stats, onRefresh }) {
         <div className="module-status">
           {moduleList.map((m) => (
             <div key={m.key} className="module-card">
-              <div className="module-status-dot {m.status}"></div>
+              <div className={`module-status-dot ${m.status}`}></div>
               <div className="module-info">
                 <h3>{m.name}</h3>
                 <span style={{ fontSize: '12px', color: '#747d8c' }}>{m.status === 'running' ? '运行中' : m.status === 'error' ? '异常' : '空闲'}</span>
@@ -89,10 +89,10 @@ function Dashboard({ stats, onRefresh }) {
           <span className="card-title">快捷操作</span>
         </div>
         <div className="quick-actions">
-          <button className="btn btn-primary" onClick={() => window.location.hash = '#/scraping'}>开始抓取</button>
-          <button className="btn btn-primary" onClick={() => window.location.hash = '#/generation'}>开始生成</button>
-          <button className="btn btn-secondary" onClick={() => window.location.hash = '#/publishing'}>打开待发布</button>
-          <button className="btn btn-secondary">查看日志</button>
+          <button className="btn btn-primary" onClick={() => onNavigate && onNavigate('scraping')}>开始抓取</button>
+          <button className="btn btn-primary" onClick={() => onNavigate && onNavigate('generation')}>开始生成</button>
+          <button className="btn btn-secondary" onClick={() => onNavigate && onNavigate('publishing')}>打开待发布</button>
+          <button className="btn btn-secondary" onClick={() => onNavigate && onNavigate('logs')}>查看日志</button>
           <button className="btn btn-secondary">系统设置</button>
         </div>
       </div>

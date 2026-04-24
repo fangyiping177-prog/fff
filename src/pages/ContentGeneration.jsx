@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 
 function ContentGeneration() {
   const [options, setOptions] = useState({
@@ -13,44 +13,80 @@ function ContentGeneration() {
   const [isGenerating, setIsGenerating] = useState(false);
   const [generatedContents, setGeneratedContents] = useState([]);
   const [selectedContent, setSelectedContent] = useState(null);
+  const [error, setError] = useState('');
+
+  // Load existing generated content on mount
+  useEffect(() => {
+    loadGeneratedContent();
+  }, []);
+
+  const loadGeneratedContent = async () => {
+    try {
+      if (window.electronAPI) {
+        const response = await window.electronAPI.getGeneratedContent();
+        if (response.success) {
+          setGeneratedContents(response.data || []);
+        }
+      }
+    } catch (e) {
+      console.error('Load generated content error:', e);
+    }
+  };
 
   const handleGenerate = async () => {
     setIsGenerating(true);
+    setError('');
 
-    // Simulate generation
-    setTimeout(() => {
-      const mockContents = [
-        {
-          id: '1',
-          title: '油皮别再这样化妆了！难怪你一直脱妆',
-          firstSentence: '作为资深油皮，我已经和脱妆斗争了5年...',
-          content: '姐妹们！我终于找到了油皮不脱妆的方法！',
-          painPoints: ['控油不够', '脱妆快', '需要补妆'],
-          replySuggestions: ['同油皮+1', '用的什么产品', '求链接'],
-          imagePrompt: '一张油皮女生对着镜子化妆的场景，背景是浴室/化妆桌',
-          used: false
-        },
-        {
-          id: '2',
-          title: '99%的人都不知道的底妆技巧',
-          firstSentence: '很多人化妆第一步就错了...',
-          content: '今天来分享一个99%的人都不知道的技巧...',
-          painPoints: ['手法不对', '不服帖'],
-          replySuggestions: ['学到了', '试试'],
-          imagePrompt: '女生在化底妆的特写，手法专业',
-          used: false
+    try {
+      if (window.electronAPI) {
+        const response = await window.electronAPI.generateContent({
+          keyword: options.track,
+          contentType: options.contentType,
+          targetCrowd: options.targetCrowd,
+          count: options.count || 3,
+          enableDedup: options.enableDedup,
+          enablePainPoints: options.enablePainPoints,
+          autoQC: options.autoQC
+        });
+
+        if (response.success) {
+          const newContents = response.data?.contents || [];
+          setGeneratedContents([...generatedContents, ...newContents]);
+          if (newContents.length > 0) {
+            setSelectedContent(newContents[0]);
+          }
+        } else {
+          setError(response.error || '生成失败');
         }
-      ];
-      setGeneratedContents(mockContents);
-      setSelectedContent(mockContents[0]);
+      } else {
+        setError('electronAPI 不可用');
+      }
+    } catch (e) {
+      console.error('Generate error:', e);
+      setError(e.message);
+    } finally {
       setIsGenerating(false);
-    }, 3000);
+    }
   };
 
-  const handleSave = (content) => {
-    setGeneratedContents(generatedContents.map(c =>
-      c.id === content.id ? { ...c, used: true } : c
-    ));
+  const handleSave = async (content) => {
+    try {
+      if (window.electronAPI) {
+        const response = await window.electronAPI.saveContent(content);
+        if (response.success) {
+          setGeneratedContents(generatedContents.map(c =>
+            c.id === content.id ? { ...c, used: true } : c
+          ));
+        }
+      } else {
+        // Fallback: local update
+        setGeneratedContents(generatedContents.map(c =>
+          c.id === content.id ? { ...c, used: true } : c
+        ));
+      }
+    } catch (e) {
+      console.error('Save error:', e);
+    }
   };
 
   return (
@@ -81,7 +117,7 @@ function ContentGeneration() {
             <div className="form-group" style={{ flex: '1 1 200px' }}>
               <label className="form-label">目标人群</label>
               <select className="form-select" value={options.targetCrowd} onChange={(e) => setOptions({ ...options, targetCrowd: e.target.value })}>
-                <option value="油皮上班族��生">油皮上班族女生</option>
+                <option value="油皮上班族女生">油皮上班族女生</option>
                 <option value="学生党">学生党</option>
                 <option value="新手小白">新手小白</option>
               </select>

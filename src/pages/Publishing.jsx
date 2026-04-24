@@ -1,39 +1,81 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 
 function Publishing() {
   const [mode, setMode] = useState('auto'); // auto or manual
-  const [pendingContents, setPendingContents] = useState([
-    {
-      id: '1',
-      title: '油皮别再这样化妆了！难怪你一直脱妆',
-      content: '姐妹们！我终于找到了油皮不脱妆的方法！',
-      image: 'cover1.png',
-      scheduledTime: null,
-      status: 'pending',
-      createdAt: '2026-04-23 10:30:00'
-    },
-    {
-      id: '2',
-      title: '99%的人都不知道的底妆技巧',
-      content: '今天来分享一个99%的人都不知道的技巧...',
-      image: 'cover2.png',
-      scheduledTime: '2026-04-23 15:00:00',
-      status: 'scheduled',
-      createdAt: '2026-04-23 09:20:00'
-    }
-  ]);
+  const [pendingContents, setPendingContents] = useState([]);
   const [selectedContent, setSelectedContent] = useState(null);
   const [publishedToday, setPublishedToday] = useState([]);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
 
-  const handlePublish = async (id) => {
-    // TODO: Call publishing API
-    console.log('Publishing:', id);
+  // Load pending content on mount
+  useEffect(() => {
+    loadPendingContent();
+  }, []);
+
+  const loadPendingContent = async () => {
+    setLoading(true);
+    setError('');
+    try {
+      if (window.electronAPI) {
+        const response = await window.electronAPI.getPendingContent();
+        if (response.success) {
+          setPendingContents(response.data?.pending || []);
+          setPublishedToday(response.data?.published || []);
+        } else {
+          setError(response.error || '加载失败');
+        }
+      } else {
+        setError('electronAPI 不可用');
+      }
+    } catch (e) {
+      console.error('Load pending error:', e);
+      setError(e.message);
+    } finally {
+      setLoading(false);
+    }
   };
 
-  const handleDelete = (id) => {
-    setPendingContents(pendingContents.filter(c => c.id !== id));
-    if (selectedContent?.id === id) {
-      setSelectedContent(null);
+  const handlePublish = async (id) => {
+    try {
+      if (window.electronAPI) {
+        const response = await window.electronAPI.publishContent(id);
+        if (response.success) {
+          // Remove from pending, add to published
+          const published = pendingContents.find(c => c.id === id);
+          if (published) {
+            setPublishedToday([...publishedToday, { ...published, publishedAt: new Date().toLocaleString() }]);
+          }
+          setPendingContents(pendingContents.filter(c => c.id !== id));
+          if (selectedContent?.id === id) {
+            setSelectedContent(null);
+          }
+        }
+      }
+    } catch (e) {
+      console.error('Publish error:', e);
+    }
+  };
+
+  const handleDelete = async (id) => {
+    try {
+      if (window.electronAPI) {
+        const response = await window.electronAPI.deletePending(id);
+        if (response.success) {
+          setPendingContents(pendingContents.filter(c => c.id !== id));
+          if (selectedContent?.id === id) {
+            setSelectedContent(null);
+          }
+        }
+      } else {
+        // Fallback: local update
+        setPendingContents(pendingContents.filter(c => c.id !== id));
+        if (selectedContent?.id === id) {
+          setSelectedContent(null);
+        }
+      }
+    } catch (e) {
+      console.error('Delete error:', e);
     }
   };
 
@@ -61,8 +103,11 @@ function Publishing() {
         <div className="card">
           <div className="card-header">
             <span className="card-title">待发布列表 ({pendingContents.length})</span>
+            <button className="btn btn-secondary" onClick={loadPendingContent}>刷新</button>
           </div>
-          {pendingContents.length > 0 ? (
+          {loading && <div className="empty-state-text">加载中...</div>}
+          {error && <div style={{ color: '#ff4757', padding: '10px' }}>{error}</div>}
+          {!loading && !error && pendingContents.length > 0 && (
             <table className="table">
               <thead>
                 <tr>
@@ -106,7 +151,8 @@ function Publishing() {
                 ))}
               </tbody>
             </table>
-          ) : (
+          )}
+          {!loading && !error && pendingContents.length === 0 && (
             <div className="empty-state">
               <div className="empty-state-icon">📤</div>
               <div className="empty-state-text">暂无待发布内容</div>

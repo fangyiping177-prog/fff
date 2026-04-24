@@ -1,45 +1,68 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 
 function QualityCheck() {
-  const [contents, setContents] = useState([
-    {
-      id: '1',
-      title: '油皮别再这样化妆了！难怪你一直脱妆',
-      scores: {
-        titlePrefix: 85,
-        titlePattern: 92,
-        firstSentence: 88,
-        bodyStart: 90,
-        bodySkeleton: 78,
-        painPoints: 95,
-        reply: 82,
-        imagePrompt: 88,
-        history: 70,
-        total: 85
-      },
-      problems: ['历史重复分较低'],
-      status: 'pass'
-    },
-    {
-      id: '2',
-      title: '99%的人都不知道的底妆技巧',
-      scores: {
-        titlePrefix: 92,
-        titlePattern: 88,
-        firstSentence: 85,
-        bodyStart: 87,
-        bodySkeleton: 82,
-        painPoints: 90,
-        reply: 78,
-        imagePrompt: 85,
-        history: 75,
-        total: 82
-      },
-      problems: ['评论回复重复分较低'],
-      status: 'pass'
-    }
-  ]);
+  const [contents, setContents] = useState([]);
   const [selectedContent, setSelectedContent] = useState(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
+
+  // Load QC results on mount
+  useEffect(() => {
+    loadQCResults();
+  }, []);
+
+  const loadQCResults = async () => {
+    setLoading(true);
+    setError('');
+    try {
+      if (window.electronAPI) {
+        const response = await window.electronAPI.getQCResults();
+        if (response.success) {
+          setContents(response.data || []);
+        } else {
+          setError(response.error || '加载失败');
+        }
+      } else {
+        setError('electronAPI 不可用');
+      }
+    } catch (e) {
+      console.error('Load QC results error:', e);
+      setError(e.message);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const handleFix = async (contentId, part) => {
+    try {
+      if (window.electronAPI) {
+        const response = await window.electronAPI.fixContent(contentId, part);
+        if (response.success) {
+          // Update the content with fixed version
+          setContents(contents.map(c =>
+            c.id === contentId ? { ...c, ...response.data } : c
+          ));
+          if (selectedContent?.id === contentId) {
+            setSelectedContent({ ...selectedContent, ...response.data });
+          }
+        }
+      }
+    } catch (e) {
+      console.error('Fix error:', e);
+    }
+  };
+
+  const handleReQC = async (contentId) => {
+    // Re-run quality check
+    await loadQCResults();
+  };
+
+  const handleApprove = (content) => {
+    // Move to pending or update status
+    setContents(contents.map(c =>
+      c.id === content.id ? { ...c, status: 'approved' } : c
+    ));
+  };
 
   const scoreItems = [
     { key: 'titlePrefix', label: '标题前缀重复分' },
@@ -66,9 +89,11 @@ function QualityCheck() {
         <div className="card">
           <div className="card-header">
             <span className="card-title">质检结果 ({contents.length})</span>
-            <button className="btn btn-secondary">导出报告</button>
+            <button className="btn btn-secondary" onClick={loadQCResults}>刷新</button>
           </div>
-          {contents.length > 0 ? (
+          {loading && <div className="empty-state-text">加载中...</div>}
+          {error && <div style={{ color: '#ff4757', padding: '10px' }}>{error}</div>}
+          {!loading && !error && contents.length > 0 && (
             <table className="table">
               <thead>
                 <tr>
@@ -111,7 +136,8 @@ function QualityCheck() {
                 ))}
               </tbody>
             </table>
-          ) : (
+          )}
+          {!loading && !error && contents.length === 0 && (
             <div className="empty-state">
               <div className="empty-state-icon">✅</div>
               <div className="empty-state-text">暂无质检结果</div>
@@ -155,15 +181,15 @@ function QualityCheck() {
               </div>
             )}
             <div style={{ marginTop: '20px', display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
-              <button className="btn btn-secondary">修标题</button>
-              <button className="btn btn-secondary">修首句</button>
-              <button className="btn btn-secondary">修正文</button>
-              <button className="btn btn-secondary">修评论</button>
-              <button className="btn btn-secondary">修图片</button>
+              <button className="btn btn-secondary" onClick={() => handleFix(selectedContent.id, 'title')}>修标题</button>
+              <button className="btn btn-secondary" onClick={() => handleFix(selectedContent.id, 'firstSentence')}>修首句</button>
+              <button className="btn btn-secondary" onClick={() => handleFix(selectedContent.id, 'body')}>修正文</button>
+              <button className="btn btn-secondary" onClick={() => handleFix(selectedContent.id, 'reply')}>修评论</button>
+              <button className="btn btn-secondary" onClick={() => handleFix(selectedContent.id, 'imagePrompt')}>修图片</button>
             </div>
             <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-              <button className="btn btn-primary">重新质检</button>
-              <button className="btn btn-success">通过</button>
+              <button className="btn btn-primary" onClick={() => handleReQC(selectedContent.id)}>重新质检</button>
+              <button className="btn btn-success" onClick={() => handleApprove(selectedContent)}>通过</button>
             </div>
           </div>
         ) : (

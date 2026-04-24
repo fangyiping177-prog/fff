@@ -3,6 +3,8 @@ import React, { useState, useEffect } from 'react';
 function MaterialLibrary() {
   const [materials, setMaterials] = useState([]);
   const [selectedMaterial, setSelectedMaterial] = useState(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
   const [filter, setFilter] = useState({
     category: 'all',
     type: 'all',
@@ -10,54 +12,32 @@ function MaterialLibrary() {
     used: 'all'
   });
 
-  // Mock data
-  useEffect(() => {
-    const mockMaterials = [
-      {
-        id: '1',
-        title: '油皮必看！夏天持妆8小时的秘密',
-        category: '底妆',
-        type: '笔记',
-        likes: 12500,
-        tags: ['油皮', '持妆', '夏天'],
-        used: false,
-        source: '小红书',
-        content: '作为资深油皮，我已经和脱妆斗争了5年...',
-        comments: ['求产品链接', '真的有用吗', '试试看',
-'油皮真的伤不起', '终于找到组织了'],
-        painPoints: ['控油不够', '脱妆快', '需要补妆']
-      },
-      {
-        id: '2',
-        title: '99%的人都不知道的底妆技巧',
-        category: '技巧',
-        type: '教程',
-        likes: 8900,
-        tags: ['技巧', '新手', '教程'],
-        used: true,
-        source: '小红书',
-        content: '很多人化妆第一步就错了...',
-        comments: ['学到了', '原来如此', '试试',
-'新手必看', '太实用了'],
-        painPoints: ['手法不对', '不服帖', '卡粉']
-      },
-      {
-        id: '3',
-        title: '早八人5分钟快速出门妆',
-        category: '效率',
-        type: '教程',
-        likes: 6700,
-        tags: ['快速', '通勤', '5分钟'],
-        used: false,
-        source: '小红书',
-        content: '每天早上都迟到？因为你不会化妆...',
-        comments: ['太实用了', '拯救早起党', '学到了',
-'终于能多睡10分钟', '回购一辈子的'],
-        painPoints: ['早上太赶', '没时间化妆', '想多睡']
+  // Load materials from API
+  const loadMaterials = async () => {
+    setLoading(true);
+    setError('');
+    try {
+      if (window.electronAPI) {
+        const response = await window.electronAPI.getMaterials(filter);
+        if (response.success) {
+          setMaterials(response.data || []);
+        } else {
+          setError(response.error || '加载失败');
+        }
+      } else {
+        setError('electronAPI 不可用');
       }
-    ];
-    setMaterials(mockMaterials);
-  }, []);
+    } catch (e) {
+      console.error('Load materials error:', e);
+      setError(e.message);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    loadMaterials();
+  }, [filter]);
 
   const handleSelectMaterial = (material) => {
     setSelectedMaterial(material);
@@ -105,37 +85,48 @@ function MaterialLibrary() {
         <div className="card">
           <div className="card-header">
             <span className="card-title">素材列表 ({materials.length})</span>
+            <button className="btn btn-secondary" onClick={loadMaterials}>刷新</button>
           </div>
-          <table className="table">
-            <thead>
-              <tr>
-                <th>标题</th>
-                <th>分类</th>
-                <th>类型</th>
-                <th>热度</th>
-                <th>状态</th>
-              </tr>
-            </thead>
-            <tbody>
-              {materials.map((m) => (
-                <tr
-                  key={m.id}
-                  onClick={() => handleSelectMaterial(m)}
-                  style={{ cursor: 'pointer', backgroundColor: selectedMaterial?.id === m.id ? '#f8f9fa' : 'transparent' }}
-                >
-                  <td>{m.title}</td>
-                  <td>{m.category}</td>
-                  <td>{m.type}</td>
-                  <td>{m.likes.toLocaleString()}</td>
-                  <td>
-                    <span className={`badge ${m.used ? 'badge-warning' : 'badge-success'}`}>
-                      {m.used ? '已使用' : '未使用'}
-                    </span>
-                  </td>
+          {loading && <div className="empty-state-text">加载中...</div>}
+          {error && <div style={{ color: '#ff4757', padding: '10px' }}>{error}</div>}
+          {!loading && !error && materials.length > 0 && (
+            <table className="table">
+              <thead>
+                <tr>
+                  <th>标题</th>
+                  <th>分类</th>
+                  <th>类型</th>
+                  <th>热度</th>
+                  <th>状态</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {materials.map((m) => (
+                  <tr
+                    key={m.id}
+                    onClick={() => handleSelectMaterial(m)}
+                    style={{ cursor: 'pointer', backgroundColor: selectedMaterial?.id === m.id ? '#f8f9fa' : 'transparent' }}
+                  >
+                    <td>{m.title}</td>
+                    <td>{m.category}</td>
+                    <td>{m.type}</td>
+                    <td>{m.likes?.toLocaleString() || '-'}</td>
+                    <td>
+                      <span className={`badge ${m.used ? 'badge-warning' : 'badge-success'}`}>
+                        {m.used ? '已使用' : '未使用'}
+                      </span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+          {!loading && !error && materials.length === 0 && (
+            <div className="empty-state">
+              <div className="empty-state-icon">📁</div>
+              <div className="empty-state-text">暂无素材</div>
+            </div>
+          )}
         </div>
       </div>
 

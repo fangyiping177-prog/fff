@@ -7,14 +7,19 @@
     "dev": "concurrently \"npm run dev:vite\" \"npm run dev:electron\"",
     "dev:vite": "vite",
     "dev:electron": "wait-on http://localhost:5173 && electron .",
-    "build": "vite build && electron-builder",
-    "build:win": "vite build && electron-builder --win",
-    "start": "electron ."
+    "build": "vite build",
+    "build:win": "vite build",
+    "start": "electron .",
+    "pack": "npm run build && electron-builder --dir",
+    "dist": "npm run build && electron-builder",
+    "dist:win": "npm run build && electron-builder --win"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
     "axios": "^1.15.2",
+    "cors": "^2.8.6",
     "electron-log": "^5.3.3",
+    "express": "^5.2.1",
     "jimp": "^1.6.1",
     "node-fetch": "^3.3.2",
     "openai": "^4.0.0",
@@ -28,23 +33,35 @@
     "@vitejs/plugin-react": "^4.3.4",
     "concurrently": "^9.1.2",
     "electron": "^34.0.2",
-    "electron-builder": "^25.1.8",
+    "electron-builder": "^26.8.1",
     "vite": "^6.0.11",
     "wait-on": "^8.0.3"
   },
   "build": {
-    "appId": "com.xhs.auto.desktop",
-    "productName": "XHS自动发布工具",
+    "appId": "com.xhs.auto",
+    "productName": "XHS自动发布",
     "directories": {
       "output": "release"
-    },
-    "win": {
-      "target": "nsis"
     },
     "files": [
       "dist/**/*",
       "electron/**/*",
       "package.json"
-    ]
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "installerIcon": "assets/icon.ico",
+      "uninstallerIcon": "assets/icon.ico"
+    }
   }
 }

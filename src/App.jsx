@@ -5,6 +5,7 @@ import MaterialLibrary from './pages/MaterialLibrary';
 import ContentGeneration from './pages/ContentGeneration';
 import QualityCheck from './pages/QualityCheck';
 import Publishing from './pages/Publishing';
+import Logs from './pages/Logs';
 
 const pages = {
   dashboard: { title: '首页总览', icon: '📊' },
@@ -12,7 +13,8 @@ const pages = {
   library: { title: '素材库', icon: '📁' },
   generation: { title: '内容生成', icon: '✏️' },
   qc: { title: '质检中心', icon: '✅' },
-  publishing: { title: '发布中心', icon: '📤' }
+  publishing: { title: '发布中心', icon: '📤' },
+  logs: { title: '日志中心', icon: '📝' }
 };
 
 function App() {
@@ -38,7 +40,7 @@ function App() {
   const renderPage = () => {
     switch (currentPage) {
       case 'dashboard':
-        return <Dashboard stats={stats} onRefresh={loadStats} />;
+        return <Dashboard stats={stats} onRefresh={loadStats} onNavigate={setCurrentPage} />;
       case 'scraping':
         return <Scraping />;
       case 'library':
@@ -49,8 +51,10 @@ function App() {
         return <QualityCheck />;
       case 'publishing':
         return <Publishing />;
+      case 'logs':
+        return <Logs />;
       default:
-        return <Dashboard stats={stats} onRefresh={loadStats} />;
+        return <Dashboard stats={stats} onRefresh={loadStats} onNavigate={setCurrentPage} />;
     }
   };
 
